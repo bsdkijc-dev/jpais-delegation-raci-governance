@@ -1,0 +1,10 @@
+{
+  "validator": "validate_delegation.py",
+  "status": "PASS",
+  "categories_checked": 8,
+  "doa_items_checked": 31,
+  "failure_count": 0,
+  "observation_count": 0,
+  "failures": [],
+  "observations": []
+}

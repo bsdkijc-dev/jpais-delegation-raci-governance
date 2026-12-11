@@ -1,0 +1,276 @@
+version: '1.0'
+status: APPROVED
+note: D01-D10 are proposed functional areas, not automatically established formal
+  departments. Designed for solo-founder / small-team operation with compensating
+  controls.
+divisions:
+- id: D01
+  name: Strategic Planning & Institutional Development
+  mandate: Establish institutional direction, strategic roadmap, annual work programme,
+    strategic KPIs, and programme prioritisation.
+  decision_rights: Propose institutional strategy, annual priorities, and strategic
+    alignment criteria; no independent authority to commit unbudgeted funds or alter
+    formal charter.
+  responsibilities:
+  - Draft and maintain JPAIS Strategic Plan and Annual Work Plan
+  - Assess strategic alignment of new programme and budget proposals
+  - Maintain institutional KPI framework and strategic performance reports
+  authority_limitations: Cannot approve institutional strategy, create formal divisions,
+    or authorise expenditure without Level 1 Leadership approval.
+  required_consultations:
+  - D02
+  - D03
+  - D04
+  - D07
+  - D10
+  reporting_obligations: Quarterly strategic performance report and annual work plan
+    review to Institutional Leadership.
+  approval_dependencies: Requires Level 1 Institutional Leadership approval for strategic
+    plans, priorities, and governance frameworks.
+  accountability_requirements: Maintain traceable rationale for strategic prioritisation
+    and alignment scoring.
+  escalation_pathway: D01 Functional Lead -> D02 (cross-programme conflict) or D10
+    (risk) -> Level 1 Institutional Leadership
+- id: D02
+  name: Programme & Project Management
+  mandate: Coordinate programmes, initiate and plan projects, manage WBS/schedules,
+    coordinate cross-divisional delivery, and monitor progress.
+  decision_rights: Approve operational task sequencing within approved project charters
+    and budgets; recommend project initiation, scope changes, and closure.
+  responsibilities:
+  - Maintain Programme Portfolio, Project Charters, and Implementation Plans
+  - Coordinate dependencies across D01-D10
+  - Prepare consolidated programme progress and milestone reports
+  authority_limitations: Cannot approve material scope changes, unbudgeted expenditure,
+    or external commitments.
+  required_consultations:
+  - D01
+  - D03
+  - D05
+  - D06
+  - D08
+  reporting_obligations: Monthly programme progress report and milestone variance
+    log to Leadership and D10.
+  approval_dependencies: Project charters and material scope/budget changes require
+    D03 financial review and Level 1 approval.
+  accountability_requirements: Maintain complete project charter, deliverable acceptance,
+    and change-request audit trail.
+  escalation_pathway: D02 Functional Lead -> D01 (priority conflict) / D03 (budget)
+    -> Level 1 Institutional Leadership
+- id: D03
+  name: Finance, Budgeting & Resource Management
+  mandate: Prepare budgets, verify cost estimates and price reasonableness, assess
+    funding sources, monitor budget execution, and prepare financial accountability
+    reports.
+  decision_rights: Perform mandatory financial verification and cost-reasonableness
+    sign-off; recommend budget approval or revision; no unilateral authority to approve
+    own requests or waive thresholds.
+  responsibilities:
+  - Prepare Annual Budget Plan and Budget Justification Reviews
+  - Verify cost estimates, duplicate-funding checks, and zero-cost-first alternatives
+  - Track budget vs. actuals and prepare Financial Accountability Reports
+  authority_limitations: Cannot approve budgets above delegated Level 2 scope, authorise
+    unbudgeted commitments, or execute payments without independent verification.
+  required_consultations:
+  - D01
+  - D02
+  - D04
+  - D08
+  - D10
+  reporting_obligations: Monthly budget execution report and exception log to Institutional
+    Leadership and D10.
+  approval_dependencies: Budget approvals and THRESHOLD-01..05 require Level 1 Leadership
+    determination and sign-off.
+  accountability_requirements: Preserve original source figures, separation of verification
+    from approval, and complete financial audit trails.
+  escalation_pathway: D03 Functional Lead -> D10 (control breach) -> Level 1 Institutional
+    Leadership
+- id: D04
+  name: Legal, Ethics & Regulatory Compliance
+  mandate: Identify legal/regulatory obligations, review contracts/MoUs/licences/IP,
+    conduct data protection and ethical AI assessments, and advise on compliance.
+  decision_rights: Issue mandatory legal/ethics/compliance clearance or hold on contracts,
+    data sharing, IP/licensing, and AI deployments; cannot override Leadership on
+    risk acceptance.
+  responsibilities:
+  - Maintain Legal Compliance Checklist, IP & Licensing Register, and Contract Reviews
+  - Conduct Data Protection Impact Assessments and Ethical AI Assessments
+  - Verify statutory and regulatory alignment (e.g., UU PDP, Supreme Court regulations)
+  authority_limitations: Cannot sign binding contracts, accept material legal risks
+    on behalf of JPAIS, or issue official judicial/institutional opinions.
+  required_consultations:
+  - D05
+  - D06
+  - D07
+  - D09
+  - D10
+  reporting_obligations: Compliance clearance memos and regulatory risk alerts to
+    Institutional Leadership and D10.
+  approval_dependencies: Material legal risk acceptance and binding agreements require
+    Level 1 Institutional Leadership approval.
+  accountability_requirements: Document legal basis, verification status, and unresolved
+    legal questions with sources.
+  escalation_pathway: D04 Functional Lead -> D10 (compliance breach) -> Level 1 Institutional
+    Leadership
+- id: D05
+  name: Technology, AI & Infrastructure Engineering
+  mandate: Architect, develop, configure, and maintain local-first open-source software,
+    AI models, vector/graph databases, and infrastructure.
+  decision_rights: Approve technical design and non-breaking local development configurations
+    within approved architecture; recommend technology selection and production releases.
+  responsibilities:
+  - Maintain system architecture (PostgreSQL, Qdrant, Neo4j, Python, Ollama) on localhost-bound
+    infrastructure
+  - Develop and test software, AI pipelines, and automation scripts
+  - Execute technical feasibility reviews and release packaging
+  authority_limitations: Cannot deploy high-impact AI systems, initiate paid cloud/API
+    services, or expose internal services publicly without Level 1 approval.
+  required_consultations:
+  - D03
+  - D04
+  - D06
+  - D10
+  reporting_obligations: Technical feasibility assessments, release notes, and system
+    health/backup logs to D02 and D10.
+  approval_dependencies: High-impact AI deployment and infrastructure expenditure
+    require D04, D06, D10 review and Level 1 approval.
+  accountability_requirements: Maintain version-controlled code, reproducible environments,
+    and change logs.
+  escalation_pathway: D05 Functional Lead -> D04/D06 (security/data) -> D10 -> Level
+    1 Institutional Leadership
+- id: D06
+  name: Data Governance & Knowledge Management
+  mandate: Classify data (P1-P5/S0), govern data access, provenance, quality, anonymisation,
+    retention/disposal, and institutional knowledge bases.
+  decision_rights: Approve data classification proposals and internal access provisioning
+    within policy; block publication of unverified or P3-P5 restricted data.
+  responsibilities:
+  - Maintain Data Classification Register (P1-P5, S0), Source Register, and Provenance
+    Records
+  - Enforce privacy screening, zero-imputation, and PII exclusion rules
+  - Manage institutional knowledge base, semantic wiki, and archival retention
+  authority_limitations: Cannot authorise external disclosure of restricted data or
+    waive privacy/publication stop rules.
+  required_consultations:
+  - D04
+  - D05
+  - D07
+  - D10
+  reporting_obligations: Data quality, classification, and privacy screening audit
+    logs to Leadership and D10.
+  approval_dependencies: External dataset publication requires D04, D06, D10 gates
+    and Level 1 Leadership approval.
+  accountability_requirements: Maintain SHA-256 hashes, 10-field provenance, and immutable
+    release logs.
+  escalation_pathway: D06 Functional Lead -> D04 (privacy/legal) -> D10 (incident)
+    -> Level 1 Institutional Leadership
+- id: D07
+  name: Research, Policy & Evaluation
+  mandate: Conduct judicial policy research, comparative legal studies, empirical
+    evaluation, and draft policy briefs and academic outputs.
+  decision_rights: Approve research methodology and internal working drafts; recommend
+    policy briefs and research outputs for external release.
+  responsibilities:
+  - Design and execute judicial policy and comparative legal research
+  - Produce evidence-based policy briefs, working papers, and evaluation studies
+  - Ensure source-grounding and separation of verified facts from analytical inferences
+  authority_limitations: Cannot publish official institutional positions or represent
+    Mahkamah Agung RI / partner institutions without approval.
+  required_consultations:
+  - D01
+  - D04
+  - D06
+  - D09
+  reporting_obligations: Research progress, citation verification logs, and draft
+    briefs to D02 and Leadership.
+  approval_dependencies: External publication or official policy submission requires
+    D04, D06 review and Level 1 approval.
+  accountability_requirements: Maintain complete source citations, methodology transparency,
+    and AI-assistance disclosures.
+  escalation_pathway: D07 Functional Lead -> D04/D06 (publication/IP) -> Level 1 Institutional
+    Leadership
+- id: D08
+  name: Operations, Procurement & Administration
+  mandate: Prepare procurement requests, manage assets/inventory, coordinate administrative
+    workflows, and execute approved operational logistics.
+  decision_rights: Execute routine administrative coordination and approved operational
+    tasks; prepare procurement specifications without self-approving awards.
+  responsibilities:
+  - Prepare procurement documentation, vendor comparisons, and asset registers
+  - Coordinate operational logistics, scheduling, and administrative records
+  - Verify physical/digital delivery receipt independently of requisitioner where
+    practicable
+  authority_limitations: Cannot authorise expenditure, sign vendor contracts, or execute
+    payments without independent D03 verification and Leadership approval.
+  required_consultations:
+  - D02
+  - D03
+  - D04
+  - D10
+  reporting_obligations: Asset inventory, procurement log, and operational status
+    reports to D03 and Leadership.
+  approval_dependencies: All procurement commitments require D03 financial verification,
+    D04 contract review (where applicable), and Level 1 approval.
+  accountability_requirements: Maintain separation between requisition, verification,
+    acceptance, and payment.
+  escalation_pathway: D08 Functional Lead -> D03 (financial) / D04 (contract) -> D10
+    -> Level 1 Institutional Leadership
+- id: D09
+  name: Partnership, Funding & Business Development
+  mandate: Identify and cultivate institutional partnerships, research collaborations,
+    grant/funding opportunities, and external stakeholder engagement.
+  decision_rights: Initiate exploratory partnership discussions and draft non-binding
+    concept notes; recommend MoUs and funding proposals.
+  responsibilities:
+  - Maintain stakeholder/partner pipeline and grant/funding opportunity register
+  - Draft partnership concept notes, collaboration proposals, and sustainability plans
+  - Coordinate external communications and dissemination events
+  authority_limitations: Cannot execute binding MoUs/agreements, commit JPAIS resources,
+    or accept conditional funding without D03/D04 review and Level 1 approval.
+  required_consultations:
+  - D01
+  - D03
+  - D04
+  - D06
+  - D07
+  reporting_obligations: Partnership pipeline, conflict-of-interest disclosures, and
+    funding status to Leadership.
+  approval_dependencies: All formal partnerships, MoUs, and funding agreements require
+    D04 legal review, D03 financial review, and Level 1 approval.
+  accountability_requirements: Record all external commitments, sponsor conditions,
+    and conflict-of-interest checks.
+  escalation_pathway: D09 Functional Lead -> D04 (legal/COI) -> D01 (strategic fit)
+    -> Level 1 Institutional Leadership
+- id: D10
+  name: Monitoring, Evaluation, Risk & Internal Audit
+  mandate: Provide independent oversight, risk assessment, internal control testing,
+    compliance auditing, and corrective action tracking.
+  decision_rights: Independent authority to inspect records, test controls, flag non-compliance,
+    issue audit findings, and trigger mandatory escalations; no operational execution
+    authority.
+  responsibilities:
+  - Maintain Enterprise Risk Register and Governance Accountability & Control Register
+  - Conduct periodic RACI, Delegation, and Financial Control audits
+  - Track corrective actions and report control breaches directly to Leadership
+  authority_limitations: Must remain independent of operational execution and financial
+    approval; cannot approve budgets or manage day-to-day operations.
+  required_consultations:
+  - D01
+  - D02
+  - D03
+  - D04
+  - D05
+  - D06
+  - D07
+  - D08
+  - D09
+  reporting_obligations: Independent audit reports, risk alerts, and control-failure
+    notifications directly to Level 1 Institutional Leadership.
+  approval_dependencies: Audit charter, risk appetite, and formal remediation mandates
+    require Level 1 Leadership approval.
+  accountability_requirements: Preserve audit independence, immutable evidence logs,
+    and unbiased reporting.
+  escalation_pathway: D10 Independent Oversight -> Direct Escalation to Level 1 Institutional
+    Leadership
+approved_by: Cecep Mustafa (Level 1 Institutional Leadership)
+approval_date: '2026-12-11'

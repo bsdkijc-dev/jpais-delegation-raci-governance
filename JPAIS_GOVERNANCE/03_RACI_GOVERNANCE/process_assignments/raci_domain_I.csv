@@ -1,0 +1,9 @@
+process_id,domain,process_name,process_owner,responsible_R,accountable_A,consulted_C,informed_I,D01,D02,D03,D04,D05,D06,D07,D08,D09,D10,approval_gate,required_evidence,escalation_pathway,conflict_compensating_control
+I01,I,Institutional Stakeholder Mapping & Partner Pipeline,D09,D09,D09,"D01, D07",D10,C,-,-,-,-,-,C,-,R/A,I,Pipeline Review,Stakeholder & Partner Register,D01 -> Level 1,Exploratory only; non-binding
+I02,I,Partnership Concept Note & Collaboration Proposal Drafting,D09,D09,D09,"D01, D04, D07","D03, D10",C,-,I,C,-,-,C,-,R/A,I,D01/D04 Pre-Review,Partnership Concept Note,D04 -> Level 1,Marked non-binding until MoU
+I03,I,MoU & Collaboration Agreement Negotiation & Approval,D09,D09,Level 1,"D01, D03, D04, D06",D10,C,-,C,C,-,C,-,-,R,I,Level 1 MoU Sign-Off,Signed MoU & Legal Review,ESC-05 -> Level 1,Reserved Matter RM-06
+I04,I,Grant & Funding Opportunity Screening & Proposal,D09,D09,Level 1,"D01, D03, D04","D02, D10",C,I,C,C,-,-,-,-,R,I,Level 1 Submission Approval,Grant Proposal & Duplicate Check,ESC-01 / ESC-05,CTL-04 duplicate-funding check
+I05,I,External Dissemination Event & Seminar Coordination,D09,D09,D09,"D07, D04, D08","D01, D10",I,-,-,C,-,-,C,C,R/A,I,Event Readiness Sign-Off,Event Brief & Speaker Clearances,ESC-11 -> Level 1,BRIN/MA RI style event governance
+I06,I,"Public Portfolio, Website & GitHub Branding Governance",D09,D09,Level 1,"D04, D05, D06, D07",D10,-,-,-,C,C,C,C,-,R,I,Publication Clearance,Approved Public Profile/Site Copy,ESC-11 -> Level 1,Minimalist academic style; no P3-P5
+I07,I,Partner Performance & Relationship Review,D09,D09,D09,"D02, D07, D10",D01,I,C,-,-,-,-,C,-,R/A,C,Annual Partner Review,Partner Review Summary,ESC-07 / ESC-09,Check ongoing COI
+I08,I,Funding Sustainability & Business Development Planning,D09,D09,Level 1,"D01, D03","D04, D10",C,-,C,I,-,-,-,-,R,I,Level 1 Strategic Review,Sustainability Plan,D01 -> Level 1,Zero-cost-first baseline preserved

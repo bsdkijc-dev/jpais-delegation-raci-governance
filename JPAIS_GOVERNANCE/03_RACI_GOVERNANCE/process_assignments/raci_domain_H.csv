@@ -1,0 +1,9 @@
+process_id,domain,process_name,process_owner,responsible_R,accountable_A,consulted_C,informed_I,D01,D02,D03,D04,D05,D06,D07,D08,D09,D10,approval_gate,required_evidence,escalation_pathway,conflict_compensating_control
+H01,H,Administrative Workflow & Calendar Coordination,D08,D08,D08,D02,"D01, D03",I,C,I,-,-,-,-,R/A,-,-,Routine Operational Log,Schedule & Coordination Log,D02 -> Level 1,Routine Level 4 execution
+H02,H,Procurement Specification & Vendor Quote Collection,D08,D08,D08,"D03, D05",D10,-,-,C,-,C,-,-,R/A,-,I,D03 Cost Check,Procurement Spec & Quote Matrix,ESC-06 -> D10,CTL-05 separate spec from award
+H03,H,Procurement Award & Purchase Order Execution,D08,D08,Level 1,"D03, D04",D10,-,-,C,C,-,-,-,R,-,I,Level 1 Award Approval,Signed PO / Contract,ESC-06 -> Level 1,No PO without Expenditure Auth
+H04,H,Goods/Services Delivery Receipt & Acceptance,D08,D08,D08,"D02, D05","D03, D10",-,C,I,-,C,-,-,R/A,-,I,Independent Receipt Check,Signed Delivery Receipt,ESC-06 -> D03,CTL-05 separate from payment
+H05,H,Hardware & Digital Asset Inventory Management,D08,D08,D08,"D05, D03",D10,-,-,C,-,C,-,-,R/A,-,I,Quarterly Inventory Audit,Asset Inventory Register,D10 -> Level 1,"Tracks Dell, GEEKOM, licences"
+H06,H,"Asset Maintenance, Upgrade & Disposal Administration",D08,D08,Level 1,"D03, D05, D06",D10,-,-,C,-,C,C,-,R,-,I,Level 1 Disposal Approval,Maintenance/Disposal Record,ESC-04 -> Level 1,Requires D06 data wipe before disposal
+H07,H,Institutional Document Control & Archival Administration,D08,D08,D08,D06,D10,-,-,-,-,-,C,-,R/A,-,I,Archive Completeness Check,Document Control Index,D06 -> D10,CTL-09 documentation control
+H08,H,Operational Continuity & Workspace Safety Administration,D08,D08,D08,"D05, D10",D01,I,-,-,-,C,-,-,R/A,-,C,Continuity Checklist,Operational Continuity Log,ESC-04 -> Level 1,Covers power/network/backup readiness

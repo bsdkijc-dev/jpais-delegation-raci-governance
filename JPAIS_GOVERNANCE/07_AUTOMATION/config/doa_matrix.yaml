@@ -1,0 +1,501 @@
+version: '1.0'
+status: APPROVED
+sections:
+- section_id: SEC-01
+  section_name: 1. Strategic decisions
+  items:
+  - authority_id: DOA-01-01
+    category: Strategic Authority
+    decision: Adopt or amend JPAIS Strategic Operating Model & Charter
+    initiating_function: D01
+    reviewing_function: D02, D04, D10
+    recommending_authority: D01
+    approving_authority: Level 1 — Institutional Leadership
+    executing_function: D01
+    oversight_function: D10
+    delegation_level: Level 1 (Reserved)
+    financial_implication: Indirect (Strategic)
+    approval_condition: Cross-divisional consultation completed
+    escalation_trigger: Mandate conflict or charter ambiguity
+    evidence_required: Strategic Plan, Consultation Log, Signed Decision Record
+    status: APPROVED
+  - authority_id: DOA-01-02
+    category: Strategic Authority
+    decision: Approve Annual Work Programme & Strategic Priorities
+    initiating_function: D01
+    reviewing_function: D02, D03
+    recommending_authority: D01
+    approving_authority: Level 1 — Institutional Leadership
+    executing_function: D01, D02
+    oversight_function: D10
+    delegation_level: Level 1 (Reserved)
+    financial_implication: Yes (Annual Budget Linked)
+    approval_condition: Aligned with capacity and zero-cost-first principle
+    escalation_trigger: Priority deadlock across divisions
+    evidence_required: Annual Work Plan, Programme Priority Matrix
+    status: APPROVED
+  - authority_id: DOA-01-03
+    category: Strategic Authority
+    decision: Create, merge, or dissolve formal organisational divisions
+    initiating_function: D01
+    reviewing_function: D02, D04, D10
+    recommending_authority: D01
+    approving_authority: Level 1 — Institutional Leadership
+    executing_function: D01, D08
+    oversight_function: D10
+    delegation_level: Level 1 (Reserved)
+    financial_implication: Potential
+    approval_condition: Updated RACI and DoA impact assessment
+    escalation_trigger: Unresolved role conflict or control gap
+    evidence_required: Organisational Change Brief, Updated Charter
+    status: APPROVED
+  - authority_id: DOA-01-04
+    category: Strategic Authority
+    decision: Approve Institutional Governance Frameworks (DoA, RACI, Financial SOP)
+    initiating_function: D01
+    reviewing_function: D03, D04, D10
+    recommending_authority: D01, D10
+    approving_authority: Level 1 — Institutional Leadership
+    executing_function: D01, D02
+    oversight_function: D10
+    delegation_level: Level 1 (Reserved)
+    financial_implication: 'No'
+    approval_condition: Automated RACI and Delegation validations PASS
+    escalation_trigger: Validation FAIL or incompatible role conflict
+    evidence_required: Validation Report, Signed Adoption Record
+    status: APPROVED
+- section_id: SEC-02
+  section_name: 2. Programme and project decisions
+  items:
+  - authority_id: DOA-02-01
+    category: Programme Authority
+    decision: Initiate new Programme or approve Project Charter
+    initiating_function: D02 / Lead Division
+    reviewing_function: D01, D03, D05
+    recommending_authority: D02
+    approving_authority: Level 1 — Institutional Leadership
+    executing_function: D02 + Lead Division
+    oversight_function: D10
+    delegation_level: Level 1
+    financial_implication: Yes (Budget Line Required)
+    approval_condition: Strategic alignment (D01) and cost verification (D03)
+    escalation_trigger: Unbudgeted scope or cross-programme contention
+    evidence_required: Project Charter, WBS, Budget Justification
+    status: APPROVED
+  - authority_id: DOA-02-02
+    category: Programme Authority
+    decision: Approve routine sprint/task re-sequencing within approved scope
+    initiating_function: D02
+    reviewing_function: Executing Division
+    recommending_authority: D02
+    approving_authority: Level 2/3 — Programme/Functional Lead
+    executing_function: Executing Division
+    oversight_function: D10
+    delegation_level: Level 3
+    financial_implication: 'No'
+    approval_condition: Zero change to approved budget or external deadline
+    escalation_trigger: Critical-path slippage or resource conflict
+    evidence_required: Updated Sprint/WBS Log
+    status: APPROVED
+  - authority_id: DOA-02-03
+    category: Programme Authority
+    decision: Approve material change to programme scope, timeline, or deliverables
+    initiating_function: D02
+    reviewing_function: D01, D03, D04
+    recommending_authority: D02
+    approving_authority: Level 1 — Institutional Leadership
+    executing_function: D02
+    oversight_function: D10
+    delegation_level: Level 1 (Reserved)
+    financial_implication: Yes (Potential Cost/Schedule Impact)
+    approval_condition: Formal Change Request and impact assessment
+    escalation_trigger: Budget overrun or partner commitment impact
+    evidence_required: Change Request Form, Revised Charter, Decision Record
+    status: APPROVED
+  - authority_id: DOA-02-04
+    category: Programme Authority
+    decision: Terminate or suspend an active Programme/Project
+    initiating_function: D02 / D10
+    reviewing_function: D01, D03, D04
+    recommending_authority: D01, D02
+    approving_authority: Level 1 — Institutional Leadership
+    executing_function: D02, D03
+    oversight_function: D10
+    delegation_level: Level 1 (Reserved)
+    financial_implication: Yes (Closeout/Settlement)
+    approval_condition: Closure audit and asset/data disposition plan
+    escalation_trigger: Performance failure or compliance breach
+    evidence_required: Closure Report, Financial Settlement, Decision Record
+    status: APPROVED
+- section_id: SEC-03
+  section_name: 3. Budget and financial decisions
+  items:
+  - authority_id: DOA-03-01
+    category: Financial Authority
+    decision: Approve Annual Institutional Budget Plan
+    initiating_function: D03
+    reviewing_function: D01, D02, D10
+    recommending_authority: D03
+    approving_authority: Level 1 — Institutional Leadership
+    executing_function: D03
+    oversight_function: D10
+    delegation_level: Level 1 (Reserved)
+    financial_implication: 'Yes'
+    approval_condition: Zero-cost-first check and itemised justification
+    escalation_trigger: Funding deficit or priority dispute
+    evidence_required: Annual Budget Plan, Cost Verification Report
+    status: APPROVED
+  - authority_id: DOA-03-02
+    category: Financial Authority
+    decision: Approve Programme or Activity Budget Request (THRESHOLD-02/03)
+    initiating_function: Requesting Division
+    reviewing_function: D01, D02, D03, D04, D05, D10
+    recommending_authority: D03
+    approving_authority: 'TO BE DETERMINED AND APPROVED BY JPAIS LEADERSHIP (Provisional:
+      Level 1)'
+    executing_function: D03, Executing Division
+    oversight_function: D10
+    delegation_level: Level 1
+    financial_implication: 'Yes'
+    approval_condition: 14-stage financial workflow gates passed
+    escalation_trigger: Cost unreasonableness or duplicate funding
+    evidence_required: Executive Decision Brief, Cost Verification, Signed Approval
+    status: APPROVED
+  - authority_id: DOA-03-03
+    category: Financial Authority
+    decision: Approve Unbudgeted Expenditure or Budget Amendment (THRESHOLD-04)
+    initiating_function: Requesting Division
+    reviewing_function: D03, D04, D10
+    recommending_authority: D03
+    approving_authority: Level 1 — Institutional Leadership
+    executing_function: D03
+    oversight_function: D10
+    delegation_level: Level 1 (Reserved)
+    financial_implication: Yes (Unbudgeted)
+    approval_condition: Exceptional justification and funding source verified
+    escalation_trigger: Any unbudgeted spend > 0
+    evidence_required: Unbudgeted Exception Request, Amendment Record
+    status: APPROVED
+  - authority_id: DOA-03-04
+    category: Financial Authority
+    decision: Verify Cost Reasonableness & Issue Financial Accountability Report
+    initiating_function: D03
+    reviewing_function: D10
+    recommending_authority: D03
+    approving_authority: Level 2 — D03 Lead (Verification) / Level 1 (Report Acceptance)
+    executing_function: D03
+    oversight_function: D10
+    delegation_level: Level 2
+    financial_implication: Yes (Control)
+    approval_condition: Original figures preserved separately from variances
+    escalation_trigger: Unreconciled variance or missing receipt
+    evidence_required: Cost Verification Report, Variance & Exception Register
+    status: APPROVED
+- section_id: SEC-04
+  section_name: 4. Procurement and expenditure decisions
+  items:
+  - authority_id: DOA-04-01
+    category: Operational Authority
+    decision: Prepare Procurement Specifications & Vendor Comparison
+    initiating_function: D08 / Requesting Division
+    reviewing_function: D03
+    recommending_authority: D08
+    approving_authority: Level 2 — D08/D03 Review (Pre-Award)
+    executing_function: D08
+    oversight_function: D10
+    delegation_level: Level 4
+    financial_implication: Yes (Pre-Commitment)
+    approval_condition: Open-source/existing asset check completed first
+    escalation_trigger: Vendor conflict of interest or single-source claim
+    evidence_required: Procurement Request, Vendor Quote Matrix, COI Check
+    status: APPROVED
+  - authority_id: DOA-04-02
+    category: Financial Authority
+    decision: Authorise Expenditure & Award Procurement (THRESHOLD-01..03)
+    initiating_function: D08
+    reviewing_function: D03, D04
+    recommending_authority: D03
+    approving_authority: 'TO BE DETERMINED AND APPROVED BY JPAIS LEADERSHIP (Provisional:
+      Level 1)'
+    executing_function: D08
+    oversight_function: D10
+    delegation_level: Level 1
+    financial_implication: 'Yes'
+    approval_condition: Approved budget line + D03 verification + D04 contract check
+    escalation_trigger: Split-order suspicion or irregular terms
+    evidence_required: Expenditure Authorisation Certificate, Signed Contract/PO
+    status: APPROVED
+  - authority_id: DOA-04-03
+    category: Financial Authority
+    decision: Initiate Paid Software Subscription, Cloud Service, or Paid API
+    initiating_function: D05 / Requesting Division
+    reviewing_function: D03, D04, D05
+    recommending_authority: D03
+    approving_authority: Level 1 — Institutional Leadership (Explicit Human Approval)
+    executing_function: D08 / D05
+    oversight_function: D10
+    delegation_level: Level 1 (Reserved)
+    financial_implication: Yes (Recurring Commitment)
+    approval_condition: Zero-additional-cost-first exhausted; explicit human sign-off
+    escalation_trigger: Any unapproved paid trial or auto-renewal
+    evidence_required: Subscription Justification, Cost Cap, Signed Approval
+    status: APPROVED
+  - authority_id: DOA-04-04
+    category: Financial Authority
+    decision: Verify Delivery Receipt & Execute Payment
+    initiating_function: D08
+    reviewing_function: D03
+    recommending_authority: D03
+    approving_authority: Level 2 — D03 Payment Verification (against signed Auth)
+    executing_function: D08 / D03
+    oversight_function: D10
+    delegation_level: Level 4
+    financial_implication: Yes (Cash Outflow)
+    approval_condition: '3-way match: Authorisation + Delivery Receipt + Invoice'
+    escalation_trigger: Invoice/delivery mismatch or missing authorisation
+    evidence_required: Delivery Receipt, Verified Invoice, Payment Proof
+    status: APPROVED
+- section_id: SEC-05
+  section_name: 5. Technology and AI decisions
+  items:
+  - authority_id: DOA-05-01
+    category: Technical Authority
+    decision: Approve System Architecture & Local Open-Source Stack Changes
+    initiating_function: D05
+    reviewing_function: D06, D10
+    recommending_authority: D05
+    approving_authority: Level 2 — D05 Functional Lead (within localhost/zero-cost)
+    executing_function: D05
+    oversight_function: D10
+    delegation_level: Level 2
+    financial_implication: No (Zero-Cost)
+    approval_condition: Localhost binding (127.0.0.1) and backup compatibility preserved
+    escalation_trigger: External port exposure or hardware resource breach
+    evidence_required: Architecture Decision Record, Connectivity/Backup Test
+    status: APPROVED
+  - authority_id: DOA-05-02
+    category: Technical Authority
+    decision: Deploy High-Impact AI System or Public-Facing AI Endpoint
+    initiating_function: D05
+    reviewing_function: D04 (Ethics/Law), D06 (Data), D10 (Risk)
+    recommending_authority: D05, D04
+    approving_authority: Level 1 — Institutional Leadership
+    executing_function: D05
+    oversight_function: D10
+    delegation_level: Level 1 (Reserved)
+    financial_implication: Potential
+    approval_condition: 100% evaluation benchmark pass + Ethical AI Assessment
+    escalation_trigger: Hallucination/bias risk or failed safety gate
+    evidence_required: AI Evaluation Report, Ethical AI Assessment, Leadership Sign-Off
+    status: APPROVED
+  - authority_id: DOA-05-03
+    category: Technical Authority
+    decision: Authorise Routine Code/Pipeline Release to Local Staging/Git
+    initiating_function: D05
+    reviewing_function: D06 (if data schema), D10 (if governance)
+    recommending_authority: D05
+    approving_authority: Level 3 — D05/D02 Technical Release Gate
+    executing_function: D05
+    oversight_function: D10
+    delegation_level: Level 3
+    financial_implication: 'No'
+    approval_condition: All pytest unit tests pass; no secrets in commit
+    escalation_trigger: Test failure or credential leak detected
+    evidence_required: Git Commit Hash, Pytest Output, Release Note
+    status: APPROVED
+- section_id: SEC-06
+  section_name: 6. Data governance decisions
+  items:
+  - authority_id: DOA-06-01
+    category: Data Authority
+    decision: Classify Dataset or Document (P1-P5, S0 Synthetic)
+    initiating_function: D06 / Data Owner
+    reviewing_function: D04 (if P3-P5/PII)
+    recommending_authority: D06
+    approving_authority: Level 2 — D06 Functional Lead
+    executing_function: D06
+    oversight_function: D10
+    delegation_level: Level 2
+    financial_implication: 'No'
+    approval_condition: 10-field provenance and PII screening completed
+    escalation_trigger: Uncertain legal sensitivity or unredacted PII
+    evidence_required: Data Classification Register Entry, Privacy Checklist
+    status: APPROVED
+  - authority_id: DOA-06-02
+    category: Data Authority
+    decision: Approve External Dataset/Report Publication (GitHub Pages / Kaggle)
+    initiating_function: D06 / D07
+    reviewing_function: D04 (IP/Privacy), D06 (Quality), D10 (Audit)
+    recommending_authority: D06
+    approving_authority: Level 1 — Institutional Leadership
+    executing_function: D06, D05
+    oversight_function: D10
+    delegation_level: Level 1 (Reserved)
+    financial_implication: No (Free Community Platforms)
+    approval_condition: Classification P1 or approved P2/S0; Publication Stop Rules
+      clear
+    escalation_trigger: P3-P5 content detected or missing provenance
+    evidence_required: Data Release Checklist, SHA-256 Manifest, Human Approval Record
+    status: APPROVED
+  - authority_id: DOA-06-03
+    category: Data Authority
+    decision: Authorise Internal Access to P3-P4 Restricted Data or Data Disposal
+    initiating_function: Requesting Division
+    reviewing_function: D06, D04
+    recommending_authority: D06
+    approving_authority: Level 1 — Institutional Leadership
+    executing_function: D06, D05
+    oversight_function: D10
+    delegation_level: Level 1 (Reserved)
+    financial_implication: 'No'
+    approval_condition: Documented legal basis, least privilege, and retention check
+    escalation_trigger: Unauthorised access attempt or premature deletion
+    evidence_required: Access/Disposal Authorisation Log, Backup Snapshot
+    status: APPROVED
+- section_id: SEC-07
+  section_name: 7. Legal and compliance decisions
+  items:
+  - authority_id: DOA-07-01
+    category: Legal and Compliance Authority
+    decision: Issue Legal, IP, Licensing & Regulatory Compliance Clearance
+    initiating_function: Requesting Division
+    reviewing_function: D04
+    recommending_authority: D04
+    approving_authority: Level 2 — D04 Functional Lead (Clearance) / Level 1 (Exceptions)
+    executing_function: D04
+    oversight_function: D10
+    delegation_level: Level 2
+    financial_implication: 'No'
+    approval_condition: Verified statutory/licence references documented
+    escalation_trigger: Statutory conflict or unverified legal mandate
+    evidence_required: Legal Compliance Checklist, IP & Licensing Register
+    status: APPROVED
+  - authority_id: DOA-07-02
+    category: Legal and Compliance Authority
+    decision: Approve Contract, MoU, or Binding Legal Agreement
+    initiating_function: D09 / D08
+    reviewing_function: D04 (Legal), D03 (Financial), D10 (Risk)
+    recommending_authority: D04
+    approving_authority: Level 1 — Institutional Leadership
+    executing_function: Level 1 + D09/D08
+    oversight_function: D10
+    delegation_level: Level 1 (Reserved)
+    financial_implication: Yes (Legal/Financial Obligation)
+    approval_condition: Written D04 Contract Review & D03 Financial Check
+    escalation_trigger: Unfavourable liability or IP transfer clause
+    evidence_required: Contract Review Memo, Signed Agreement
+    status: APPROVED
+  - authority_id: DOA-07-03
+    category: Legal and Compliance Authority
+    decision: Accept Material Legal, Privacy, or Regulatory Risk
+    initiating_function: D04 / D10
+    reviewing_function: D04, D10
+    recommending_authority: D04
+    approving_authority: Level 1 — Institutional Leadership
+    executing_function: D04, Risk Owner
+    oversight_function: D10
+    delegation_level: Level 1 (Reserved)
+    financial_implication: Potential Liability
+    approval_condition: Mitigation plan and residual risk documented
+    escalation_trigger: Statutory breach risk
+    evidence_required: Risk Acceptance Record, Legal Memo
+    status: APPROVED
+- section_id: SEC-08
+  section_name: 8. Partnership and funding decisions
+  items:
+  - authority_id: DOA-08-01
+    category: Strategic Authority
+    decision: Initiate Exploratory Partnership or Research Collaboration Talks
+    initiating_function: D09
+    reviewing_function: D01, D07
+    recommending_authority: D09
+    approving_authority: Level 2 — D09 Lead (Non-Binding Only)
+    executing_function: D09
+    oversight_function: D10
+    delegation_level: Level 2
+    financial_implication: No (Non-Binding)
+    approval_condition: Explicitly marked non-binding; no resource commitment
+    escalation_trigger: Partner requests binding terms or data access
+    evidence_required: Partnership Concept Note, Meeting Log
+    status: APPROVED
+  - authority_id: DOA-08-02
+    category: Financial Authority
+    decision: Submit External Grant/Funding Proposal or Accept External Funds
+    initiating_function: D09
+    reviewing_function: D01, D03, D04, D10
+    recommending_authority: D03, D09
+    approving_authority: Level 1 — Institutional Leadership
+    executing_function: D09, D03
+    oversight_function: D10
+    delegation_level: Level 1 (Reserved)
+    financial_implication: Yes (Funding/Obligations)
+    approval_condition: Duplicate-funding check + D04 donor-terms review
+    escalation_trigger: Conflicting donor conditions or independence risk
+    evidence_required: Grant Proposal, Donor Compliance Check, Signed Approval
+    status: APPROVED
+- section_id: SEC-09
+  section_name: 9. Operational decisions
+  items:
+  - authority_id: DOA-09-01
+    category: Operational Authority
+    decision: Execute Routine Administrative Coordination & Asset Inventory Updates
+    initiating_function: D08
+    reviewing_function: D02 (if project-linked)
+    recommending_authority: D08
+    approving_authority: Level 4 — D08 Operational Execution (within mandate)
+    executing_function: D08
+    oversight_function: D10
+    delegation_level: Level 4
+    financial_implication: 'No'
+    approval_condition: Within approved annual work plan
+    escalation_trigger: Asset discrepancy or operational disruption
+    evidence_required: Updated Asset Register, Operational Activity Log
+    status: APPROVED
+  - authority_id: DOA-09-02
+    category: Operational Authority
+    decision: Approve Asset Disposal, Write-Off, or Hardware Transfer
+    initiating_function: D08
+    reviewing_function: D03, D05, D06 (data wipe)
+    recommending_authority: D03, D08
+    approving_authority: Level 1 — Institutional Leadership
+    executing_function: D08, D05
+    oversight_function: D10
+    delegation_level: Level 1
+    financial_implication: Yes (Asset Value)
+    approval_condition: Data sanitisation certificate (D06/D05) completed
+    escalation_trigger: Missing asset or unverified data wipe
+    evidence_required: Disposal Request, Wipe Certificate, Leadership Sign-Off
+    status: APPROVED
+- section_id: SEC-10
+  section_name: 10. Monitoring, risk and audit decisions
+  items:
+  - authority_id: DOA-10-01
+    category: Oversight Authority
+    decision: Initiate Internal Audit, Control Test, or Governance Validation Run
+    initiating_function: D10
+    reviewing_function: None (Independent)
+    recommending_authority: D10
+    approving_authority: Level 5 — D10 Independent Oversight
+    executing_function: D10
+    oversight_function: Level 1 Leadership
+    delegation_level: Level 5
+    financial_implication: 'No'
+    approval_condition: Read-only inspection; zero operational interference
+    escalation_trigger: Access blocked or critical control failure
+    evidence_required: Audit Scope Note, Validation Output, Findings Log
+    status: APPROVED
+  - authority_id: DOA-10-02
+    category: Oversight Authority
+    decision: Issue Mandatory Remediation Directive on Control Failure or COI
+    initiating_function: D10
+    reviewing_function: D04 (if legal)
+    recommending_authority: D10
+    approving_authority: Level 1 — Institutional Leadership
+    executing_function: Control Owner (D01-D09)
+    oversight_function: D10
+    delegation_level: Level 1 (Directive) / Level 5 (Finding)
+    financial_implication: Potential
+    approval_condition: Documented audit evidence and root-cause analysis
+    escalation_trigger: Overdue remediation or repeat failure
+    evidence_required: Audit Finding Report, Corrective Action Plan, Closure Verification
+    status: APPROVED

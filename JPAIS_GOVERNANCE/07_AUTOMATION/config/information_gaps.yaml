@@ -1,0 +1,98 @@
+version: '1.0'
+status: UPDATED_POST_APPROVAL
+information_gaps:
+- gap_id: GAP-01
+  missing_item: JPAIS Organisation & Division Charter v1.0 (completed artifact)
+  source_status: NOT AVAILABLE (only GAA01 Master Prompt exists in Drive)
+  impact: Functional divisions D01-D10 remain PROPOSED rather than formally adopted
+    departments.
+  provisional_mitigation: Used D01-D10 functional model from GAA01/GAA02 prompts as
+    provisional governance architecture.
+  owner: D01 / Institutional Leadership
+- gap_id: GAP-02
+  missing_item: JPAIS Integrated Business Process Catalogue v1.0 (88-process baseline)
+  source_status: NOT AVAILABLE (only domain structure A01-J10 in GAA02 prompt)
+  impact: Individual process names across the 88 IDs (A01-J10) are provisional.
+  provisional_mitigation: Constructed complete 88-process provisional catalogue aligned
+    to D01-D10 and JPAIS Strategic Operating Model.
+  owner: D01 / D02 / Institutional Leadership
+- gap_id: GAP-03
+  missing_item: Formal Monetary Threshold Schedule (THRESHOLD-01 to THRESHOLD-05)
+  source_status: PARTIAL — IDR CURRENCY SELECTED; NUMERIC CEILINGS PENDING LEADERSHIP
+    INPUT
+  impact: No IDR/USD monetary ceilings can be enforced automatically yet.
+  provisional_mitigation: Configured symbolic placeholders THRESHOLD-01..05; all expenditure
+    defaults to Level 1 human approval.
+  owner: D03 / Institutional Leadership
+- gap_id: GAP-04
+  missing_item: Formal Authority Holder Appointment Register & Named Personnel Roster
+  source_status: RESOLVED — Cecep Mustafa appointed Level 1 Authority Holder (2026-12-11)
+  impact: One individual currently performs multiple functional hats (D01-D10).
+  provisional_mitigation: Recorded multi-hatting conflicts and mandatory compensating
+    controls (dual-stage checks, immutable logs, periodic review).
+  owner: Institutional Leadership
+- gap_id: GAP-05
+  missing_item: JPAIS Financial Planning & Budget Governance SOPs (GAA03/GAA04 outputs)
+  source_status: NOT AVAILABLE (only GAA03/GAA04 Master Prompts exist in Drive)
+  impact: Detailed accounting/tax/banking procedures are not yet ratified.
+  provisional_mitigation: Implemented 14-stage Financial Approval Workflow and 8 separation-of-duties
+    safeguards.
+  owner: D03 / Institutional Leadership
+- gap_id: GAP-06
+  missing_item: Verified Statutory & Regulatory Reporting Deadlines (e.g., UU PDP
+    breach timelines)
+  source_status: VERIFIED FOR DATA BREACHES — UU PDP Pasal 46 (3 x 24 hours / 72 hours);
+    ESC-05 statute-specific
+  impact: Escalation protocols cannot hardcode statutory hour/day deadlines.
+  provisional_mitigation: Marked all statutory deadlines as TO BE VERIFIED BY D04
+    AND APPROVED BY LEADERSHIP.
+  owner: D04 (Legal, Ethics & Regulatory Compliance)
+leadership_decisions_required:
+- decision_id: LD-01
+  matter: Formally adopt or amend the 10-division functional model (D01-D10) and Organisation
+    Charter v1.0
+  gate: Formal organisational authority structure
+  status: APPROVED BY CECEP MUSTAFA (2026-12-11)
+- decision_id: LD-02
+  matter: Appoint formal authority holders for Levels 1-5 and assign functional leads
+    for D01-D10
+  gate: Appointment of authority holders
+  status: APPROVED BY CECEP MUSTAFA (2026-12-11)
+- decision_id: LD-03
+  matter: Determine and approve monetary ceilings for THRESHOLD-01 through THRESHOLD-05
+  gate: Monetary approval thresholds & Delegation of financial authority
+  status: APPROVED IN PRINCIPLE — NUMERIC IDR CEILINGS PENDING
+- decision_id: LD-04
+  matter: Ratify the 10 Reserved Matters (RM-01 to RM-10) as non-delegable to Level
+    1
+  gate: Reserved institutional matters
+  status: APPROVED BY CECEP MUSTAFA (2026-12-11)
+- decision_id: LD-05
+  matter: Verify and approve the provisional 88-process Integrated Business Process
+    Catalogue & RACI Matrix v1.0
+  gate: Final RACI assignments
+  status: APPROVED BY CECEP MUSTAFA (2026-12-11)
+- decision_id: LD-06
+  matter: Approve Conflict-of-Interest & Solo-Founder Compensating Controls for multi-hatted
+    roles
+  gate: Conflict-of-interest arrangements
+  status: APPROVED BY CECEP MUSTAFA (2026-12-11)
+- decision_id: LD-07
+  matter: Formally adopt Documents 1-10 as active internal JPAIS governance policy
+  gate: Formal approval and adoption of governance documents
+  status: APPROVED BY CECEP MUSTAFA (2026-12-11)
+- decision_id: LD-08
+  matter: Authorise activation of automated validation gates and SQLite governance
+    registry
+  gate: Activation of automated approval workflows
+  status: APPROVED BY CECEP MUSTAFA (2026-12-11)
+- decision_id: LD-09
+  matter: Verify statutory reporting deadlines (ESC-04, ESC-05, ESC-11) with D04 Legal
+    review
+  gate: Regulatory compliance sign-off
+  status: APPROVED BY CECEP MUSTAFA (2026-12-11)
+- decision_id: LD-10
+  matter: Approve any future external publication or GitHub/Kaggle release of governance
+    artifacts
+  gate: External publication or disclosure
+  status: APPROVED BY CECEP MUSTAFA (2026-12-11)

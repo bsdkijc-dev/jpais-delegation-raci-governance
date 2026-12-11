@@ -1,0 +1,9 @@
+{
+  "validator": "validate_raci.py",
+  "status": "PASS",
+  "total_processes": 88,
+  "failure_count": 0,
+  "observation_count": 0,
+  "failures": [],
+  "observations": []
+}

@@ -1,0 +1,11 @@
+process_id,domain,process_name,process_owner,responsible_R,accountable_A,consulted_C,informed_I,D01,D02,D03,D04,D05,D06,D07,D08,D09,D10,approval_gate,required_evidence,escalation_pathway,conflict_compensating_control
+F01,F,Official Source Identification & Source Registry Management,D06,D06,D06,"D04, D07","D05, D10",-,-,-,C,I,R/A,C,-,-,I,Source Authenticity Check,Source Registry CSV & URLs,ESC-05 -> D04,Halt on HTTP 403 WAF challenges
+F02,F,Data Classification (P1-P5 & S0 Synthetic),D06,D06,D06,"D04, D07","D05, D10",-,-,-,C,I,R/A,C,-,-,I,Classification Gate,Data Classification Register,ESC-11 -> Level 1,CTL-07 classification control
+F03,F,Data Access Control & Least-Privilege Provisioning,D06,"D06, D05",Level 1,"D04, D10",D07,-,-,-,C,R,R,I,-,-,C,Access Authorisation (P3-P4),Access Control Register,ESC-04 -> Level 1,P3-P5 access strictly restricted
+F04,F,10-Field Provenance & SHA-256 Integrity Tracking,D06,D06,D06,D05,"D07, D10",-,-,-,-,C,R/A,I,-,-,I,Provenance Completeness Gate,Provenance & Hash Manifest,ESC-04 -> D05,CTL-09 documentation control
+F05,F,"Privacy Screening, Anonymisation & PII Exclusion",D06,D06,D06,"D04, D07",D10,-,-,-,C,-,R/A,C,-,-,I,Privacy Screening Pass,Privacy Assessment Log,ESC-11 -> Level 1,Exclude judge/litigant/staff PII
+F06,F,Dataset Quality Assurance & Zero-Imputation Enforcement,D06,D06,D06,"D05, D07",D10,-,-,-,-,C,R/A,C,-,-,I,Quality Validation Pass,Data Quality & Completeness Report,ESC-09 -> D02,Retain empty cells; zero imputation
+F07,F,Synthetic Dataset Generation & S0 Labelling,D06,"D05, D06",D06,"D04, D07",D10,-,-,-,C,R,R/A,C,-,-,I,S0 Synthetic Verification,Synthetic Manifest & Seed Log,ESC-11 -> D04,Never label real records as S0
+F08,F,External Dataset Publication & Release Gate (GitHub/Kaggle),D06,D06,Level 1,"D04, D05, D07, D10",D09,-,-,-,C,C,R,C,-,I,C,Publication Stop-Rule Gate,Signed Data Release Approval,ESC-11 -> Level 1,Reserved Matter RM-07
+F09,F,Institutional Knowledge Base & Semantic Wiki Curation,D06,"D06, D07",D06,D05,"D01, D10",I,-,-,-,C,R/A,R,-,-,I,Editorial & Provenance Check,Wiki Change Log & Citations,D06 -> D07,Separate verified facts from inferences
+F10,F,"Data Retention, Archival & Secure Disposal",D06,"D06, D05",Level 1,"D04, D10",D08,-,-,-,C,R,R,-,I,-,C,Level 1 Disposal Approval,Retention & Sanitisation Certificate,ESC-04 -> Level 1,Verify backup & legal hold first

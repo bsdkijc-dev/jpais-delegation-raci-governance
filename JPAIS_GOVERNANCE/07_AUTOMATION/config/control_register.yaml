@@ -1,0 +1,176 @@
+version: '1.0'
+status: APPROVED
+controls:
+- control_id: CTL-01
+  process_id: C04, C05
+  governance_risk: Self-approval of expenditure or budget requests
+  control_objective: Prevent any individual from approving their own expenditure request
+    without a documented compensating control.
+  control_owner: D03
+  control_operator: D03 / Level 1
+  review_authority: D10
+  evidence_required: Separate Initiator, Verifier (D03), and Approver (Level 1) signatures;
+    or logged Compensating Control Record.
+  frequency: Per transaction
+  failure_condition: Same person/role listed as Initiator and Approver without active
+    compensating control.
+  corrective_action: Block payment; escalate via ESC-07/ESC-08 for independent review.
+  residual_risk: Medium (in solo-founder mode; Low when multi-person)
+  approval_status: APPROVED
+- control_id: CTL-02
+  process_id: C06, H03
+  governance_risk: Unauthorised commitments or unapproved paid subscriptions/APIs
+  control_objective: Ensure zero paid services, subscriptions, or external commitments
+    occur without explicit human approval.
+  control_owner: D03
+  control_operator: D08 / D03
+  review_authority: D10
+  evidence_required: Signed Expenditure Authorisation Certificate and Leadership approval
+    record.
+  frequency: Continuous / Monthly reconciliation
+  failure_condition: Paid service or external commitment active without prior Level
+    1 approval.
+  corrective_action: Immediate cancellation via ESC-08 and audit investigation.
+  residual_risk: Low
+  approval_status: APPROVED
+- control_id: CTL-03
+  process_id: C07, C08
+  governance_risk: Budget overruns and uncontrolled budget amendments
+  control_objective: Detect variances early and require formal amendment approval
+    for any overrun or reallocation.
+  control_owner: D03
+  control_operator: D03
+  review_authority: D10
+  evidence_required: Monthly Budget vs. Actuals Ledger preserving original figures
+    separately from variances.
+  frequency: Monthly
+  failure_condition: Actual spend exceeds approved line without signed THRESHOLD-04/amendment
+    approval.
+  corrective_action: Freeze non-essential spend and escalate via ESC-01.
+  residual_risk: Low
+  approval_status: APPROVED
+- control_id: CTL-04
+  process_id: C03, I04
+  governance_risk: Duplicate funding across programmes or external grants
+  control_objective: Prevent double-counting or double-charging of the same activity
+    across internal budgets and external grants.
+  control_owner: D03
+  control_operator: D03 + D09
+  review_authority: D10
+  evidence_required: Duplicate-Funding Cross-Check Matrix in Cost Verification Report.
+  frequency: Per budget/grant submission
+  failure_condition: Same activity cost line funded by two sources without documented
+    cost-sharing split.
+  corrective_action: Reject duplicate line and reallocate or refund excess.
+  residual_risk: Low
+  approval_status: APPROVED
+- control_id: CTL-05
+  process_id: H02, H03, H04
+  governance_risk: Procurement conflicts of interest and split-order threshold evasion
+  control_objective: Separate procurement specification, vendor selection, delivery
+    acceptance, and payment verification.
+  control_owner: D08
+  control_operator: D08 + D03
+  review_authority: D10 + D04
+  evidence_required: COI Disclosure, Competitive Quote Log, Independent Delivery Receipt.
+  frequency: Per procurement
+  failure_condition: Single person performs specification + award + acceptance, or
+    orders split to evade threshold.
+  corrective_action: Suspend award and escalate via ESC-06/ESC-07.
+  residual_risk: Medium
+  approval_status: APPROVED
+- control_id: CTL-06
+  process_id: B06, B08, G08
+  governance_risk: Unverified deliverables accepted as complete
+  control_objective: Require objective quality/acceptance verification before closing
+    milestones or releasing final payments.
+  control_owner: D02
+  control_operator: D02 + Requesting Lead
+  review_authority: D10
+  evidence_required: Signed Deliverable Acceptance Checklist and test/review evidence.
+  frequency: Per milestone
+  failure_condition: Milestone marked complete without acceptance evidence.
+  corrective_action: Reopen milestone and trigger ESC-09.
+  residual_risk: Low
+  approval_status: APPROVED
+- control_id: CTL-07
+  process_id: F02, F03, F08
+  governance_risk: Unauthorised data access or external disclosure of P3-P5 / PII
+    data
+  control_objective: Enforce P1-P5 classification, localhost-only DB binding, and
+    Publication Stop Rules.
+  control_owner: D06
+  control_operator: D06 + D05
+  review_authority: D04 + D10
+  evidence_required: Data Classification Register, Privacy Screening Log, Signed Release
+    Approval.
+  frequency: Continuous / Pre-release
+  failure_condition: P3-P5 or unscreened PII data accessible externally or published.
+  corrective_action: Immediate takedown and containment via ESC-04 / ESC-11.
+  residual_risk: Low
+  approval_status: APPROVED
+- control_id: CTL-08
+  process_id: E05, E06, E09
+  governance_risk: Unapproved AI deployment or unvalidated AI outputs in judicial
+    workflows
+  control_objective: Require Ethical AI Assessment (D04), evaluation benchmarks, and
+    Level 1 approval before deployment.
+  control_owner: D05
+  control_operator: D05 + D04
+  review_authority: D10
+  evidence_required: AI Evaluation Report, Ethical AI Assessment, Level 1 Deployment
+    Sign-Off.
+  frequency: Per model/release
+  failure_condition: AI model deployed without benchmark pass or Leadership approval.
+  corrective_action: Disable endpoint immediately via ESC-10.
+  residual_risk: Low
+  approval_status: APPROVED
+- control_id: CTL-09
+  process_id: A03, B03, D02, F04
+  governance_risk: Incomplete governance or project documentation
+  control_objective: Ensure every active programme, delegation, and dataset has complete
+    mandatory provenance and charter records.
+  control_owner: D02
+  control_operator: D02 + D06
+  review_authority: D10
+  evidence_required: Document Completeness Checklist and 10-field provenance metadata.
+  frequency: Quarterly / Gate review
+  failure_condition: Active programme or published dataset missing required charter
+    or provenance.
+  corrective_action: Place gate on HOLD until documentation completed.
+  residual_risk: Low
+  approval_status: APPROVED
+- control_id: CTL-10
+  process_id: C10, J04, J08
+  governance_risk: Weak or mutable audit trails
+  control_objective: Maintain immutable, timestamped, version-controlled decision
+    and financial logs.
+  control_owner: D10
+  control_operator: D05 + D06
+  review_authority: D10
+  evidence_required: Git commit history, SQLite audit_log table, daily GEEKOM/Dell
+    backups.
+  frequency: Daily / Per event
+  failure_condition: Decision or financial change lacks timestamp, actor, or prior-state
+    log.
+  corrective_action: Flag audit exception and restore/reconstruct from backup.
+  residual_risk: Low
+  approval_status: APPROVED
+- control_id: CTL-11
+  process_id: A04, J03
+  governance_risk: Conflicting RACI assignments or missing/multiple Accountable (A)
+    roles
+  control_objective: Enforce 1-to-1 Accountable (A) ownership and separation of duties
+    across all 88 processes.
+  control_owner: D10
+  control_operator: D01 + D10
+  review_authority: D10
+  evidence_required: Automated `validate_raci.py` and `detect_role_conflicts.py` PASS
+    report.
+  frequency: Per RACI update / Quarterly
+  failure_condition: Process has 0 or >1 'A', missing 'R', or unmitigated incompatible
+    role pair.
+  corrective_action: Reject RACI update and require D01/D10 remediation before Leadership
+    sign-off.
+  residual_risk: Low
+  approval_status: APPROVED

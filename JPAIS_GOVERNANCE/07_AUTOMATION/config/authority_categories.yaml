@@ -1,0 +1,314 @@
+version: '1.0'
+status: APPROVED
+principle_of_non_exceedance: Delegated authority can never exceed the delegator's
+  own verified or approved authority. Where formal authority is unknown, status is
+  TO BE DETERMINED AND APPROVED BY JPAIS LEADERSHIP.
+authority_levels:
+- level: Level 1
+  name: Institutional Leadership
+  status: APPROVED
+  scope: Strategic decisions, final institutional approvals, approval of governance
+    frameworks, approval of delegation arrangements, and high-impact institutional
+    commitments.
+  holder: Cecep Mustafa (Institutional Leadership)
+- level: Level 2
+  name: Functional Leadership
+  status: APPROVED
+  scope: Functional planning, technical or financial recommendations, division-level
+    resource coordination, and operational supervision within approved mandates.
+  holder: Cecep Mustafa (Solo-Founder Multi-Hatted Holder under Approved Compensating
+    Controls)
+- level: Level 3
+  name: Programme and Project Management
+  status: APPROVED
+  scope: Programme coordination, project implementation, resource utilisation within
+    approved budgets, and progress reporting.
+  holder: Cecep Mustafa (Solo-Founder Multi-Hatted Holder under Approved Compensating
+    Controls)
+- level: Level 4
+  name: Operational Execution
+  status: APPROVED
+  scope: Administrative implementation, data preparation, technical tasks, documentation,
+    and routine operational activities.
+  holder: Cecep Mustafa (Solo-Founder Multi-Hatted Holder under Approved Compensating
+    Controls)
+- level: Level 5
+  name: Independent Oversight
+  status: APPROVED
+  scope: Monitoring, compliance assessment, internal control testing, audit, and evaluation.
+  holder: Cecep Mustafa (Solo-Founder Multi-Hatted Holder under Approved Compensating
+    Controls)
+authority_categories:
+- code: A
+  name: Strategic Authority
+  sub_domains:
+  - Institutional direction
+  - Strategic priorities
+  - Institutional policy
+  - Long-term development
+  - Organisational restructuring
+  delegator: Level 1 — Institutional Leadership
+  authority_holder: Level 1 (Reserved) / D01 (Preparation & Recommendation)
+  delegated_authority: Preparation, consultation, and strategic alignment assessment
+    delegated to D01; final adoption non-delegable.
+  scope_of_delegation: Drafting strategic plans, annual work plans, and KPI frameworks;
+    no authority to bind JPAIS to new mandates.
+  preconditions: Alignment with JPAIS Organisation & Division Charter v1.0 (provisional)
+    and Strategic Operating Model.
+  approval_requirements: Explicit written approval by Level 1 Institutional Leadership.
+  prohibited_actions: Unauthorised institutional restructuring, unapproved strategic
+    pivots, or external representation.
+  reporting_obligations: Quarterly strategic review and annual work-plan report to
+    Level 1.
+  delegation_duration: Annual cycle or until formal charter revision (subject to Leadership
+    approval).
+  revocation_conditions: Material strategic drift, non-compliance with charter, or
+    Leadership directive.
+  escalation_conditions: Cross-divisional priority deadlock or conflict with institutional
+    mandate.
+  required_evidence: Approved Strategic Plan, signed Decision Record, consultation
+    log.
+- code: B
+  name: Programme Authority
+  sub_domains:
+  - Programme initiation
+  - Programme prioritisation
+  - Project approval
+  - Programme modification
+  - Programme termination
+  delegator: Level 1 — Institutional Leadership
+  authority_holder: Level 2/3 (D02 Coordination) / Level 1 (Approval & Termination)
+  delegated_authority: Project planning, WBS coordination, and routine schedule adjustments
+    within approved scope/budget.
+  scope_of_delegation: Up to Level 3 for approved projects; material scope/budget
+    changes or termination require Level 1.
+  preconditions: Approved Project Charter, D01 strategic alignment check, and D03
+    budget verification.
+  approval_requirements: Level 1 approval for initiation, material modification, and
+    termination.
+  prohibited_actions: Starting unapproved programmes, altering approved scope > tolerance,
+    or committing unbudgeted resources.
+  reporting_obligations: Monthly Project Progress Report to Level 1 and D10.
+  delegation_duration: Duration of approved Project Charter.
+  revocation_conditions: Milestone failure, budget overrun, or unapproved scope creep.
+  escalation_conditions: Schedule slippage > threshold, inter-divisional resource
+    conflict, or performance failure.
+  required_evidence: Signed Project Charter, Progress Reports, Change Request log.
+- code: C
+  name: Financial Authority
+  sub_domains:
+  - Budget preparation
+  - Budget verification
+  - Budget recommendation
+  - Budget approval
+  - Expenditure authorisation
+  - Payment execution
+  - Financial reporting
+  delegator: Level 1 — Institutional Leadership
+  authority_holder: D03 (Verification/Reporting) / Level 1 (Approval & Authorisation)
+  delegated_authority: Budget preparation, cost verification, and financial monitoring
+    delegated to D03; approval and expenditure authorisation subject to THRESHOLD-01..05.
+  scope_of_delegation: 'Strictly separated: preparation != verification != approval
+    != payment execution.'
+  preconditions: Verified budget justification, zero-cost-first check, no duplicate
+    funding, and THRESHOLD classification.
+  approval_requirements: Level 1 Leadership approval required for all budgets and
+    thresholds until formal delegation schedule is approved.
+  prohibited_actions: Self-approval of own expenditure request; initiating paid subscriptions/APIs
+    without explicit human approval; fabricating thresholds.
+  reporting_obligations: Monthly budget vs. actuals and Financial Accountability Report
+    to Level 1 and D10.
+  delegation_duration: Fiscal year or until threshold schedule revision.
+  revocation_conditions: Unauthorised expenditure, self-approval breach, or missing
+    audit trail.
+  escalation_conditions: Budget disagreement, unbudgeted request (THRESHOLD-04), or
+    suspected irregularity.
+  required_evidence: Budget Request Form, Cost Verification Sheet, Signed Approval
+    Record, Payment Receipt.
+- code: D
+  name: Technical Authority
+  sub_domains:
+  - Technology selection
+  - System architecture
+  - Software development
+  - AI deployment
+  - Infrastructure configuration
+  - Technical release authorisation
+  delegator: Level 1 — Institutional Leadership
+  authority_holder: D05 (Architecture/Dev) / Level 1 (High-Impact AI & External Release)
+  delegated_authority: Local-first open-source software development, unit testing,
+    and localhost infrastructure configuration.
+  scope_of_delegation: Level 2/3 for local non-breaking changes; Level 1 + D04/D06/D10
+    review for high-impact AI or public releases.
+  preconditions: Zero-additional-cost-first compliance, localhost-only data binding,
+    and passing automated tests.
+  approval_requirements: Level 1 approval for new external integrations, paid tools,
+    or high-impact AI deployment.
+  prohibited_actions: Deploying unvalidated AI models to production, opening external
+    database ports, or purchasing cloud services.
+  reporting_obligations: Release notes, test results, and backup verification logs
+    to D02 and D10.
+  delegation_duration: Continuous within approved architecture baseline; reviewed
+    semi-annually.
+  revocation_conditions: Security misconfiguration, unapproved AI deployment, or data
+    sovereignty breach.
+  escalation_conditions: Technical feasibility blocker, AI safety risk, or infrastructure
+    security alert.
+  required_evidence: Architecture Decision Record, Test Report, Release Approval Checklist.
+- code: E
+  name: Data Authority
+  sub_domains:
+  - Data classification
+  - Data access
+  - Data acquisition
+  - Data processing
+  - Data publication
+  - Data retention and disposal
+  delegator: Level 1 — Institutional Leadership
+  authority_holder: D06 (Stewardship/Classification) / Level 1 (External Publication
+    & P3-P5 Exceptions)
+  delegated_authority: Data classification (P1-P5, S0), internal access provisioning,
+    provenance tracking, and quality checks.
+  scope_of_delegation: Level 2 for internal P1/P2/S0 handling; Level 1 + D04 + D06
+    + D10 gate for external publication.
+  preconditions: 10-field provenance record, PII screening, zero-imputation compliance,
+    and SHA-256 integrity hash.
+  approval_requirements: 'Publication Stop Rule: D04 + D06 + D10 clearance and Level
+    1 approval before public release.'
+  prohibited_actions: External disclosure of P3-P5 restricted/confidential data, scraping
+    blocked sources (HTTP 403), or unapproved data transfers.
+  reporting_obligations: Data Classification Register, Privacy Assessment, and Release
+    Log to Level 1 and D10.
+  delegation_duration: Continuous under Data Governance & Publication Policy; annual
+    review.
+  revocation_conditions: Unauthorised data access, PII exposure, or bypassing publication
+    stop rules.
+  escalation_conditions: Data security incident, unapproved external disclosure, or
+    classification dispute.
+  required_evidence: Data Classification Record, Privacy Screening Checklist, Signed
+    Release Approval.
+- code: F
+  name: Legal and Compliance Authority
+  sub_domains:
+  - Legal review
+  - Contract review
+  - Regulatory compliance
+  - Intellectual property review
+  - Data protection assessment
+  - Ethical AI assessment
+  delegator: Level 1 — Institutional Leadership
+  authority_holder: D04 (Review/Clearance) / Level 1 (Risk Acceptance & Contract Execution)
+  delegated_authority: Conducting legal/regulatory/IP/privacy/ethical AI reviews and
+    issuing compliance clearance or holds.
+  scope_of_delegation: Advisory and gatekeeping clearance only; cannot execute binding
+    contracts or waive statutory duties.
+  preconditions: Verified legal sources, documented licence terms, and complete contract/dataset
+    metadata.
+  approval_requirements: Level 1 Leadership approval to accept material legal risk
+    or sign binding agreements.
+  prohibited_actions: Issuing formal judicial/institutional opinions without mandate,
+    signing unreviewed contracts, or inventing statutory deadlines.
+  reporting_obligations: Compliance Checklists, Contract Reviews, and Regulatory Risk
+    Alerts to Level 1 and D10.
+  delegation_duration: Ongoing functional mandate; reviewed annually.
+  revocation_conditions: Conflict of interest, failure to flag known legal non-compliance,
+    or unauthorised legal commitment.
+  escalation_conditions: Regulatory breach, IP infringement claim, or unresolved ethical
+    AI concern.
+  required_evidence: Legal Compliance Checklist, Data Protection Assessment, Signed
+    Contract Review.
+- code: G
+  name: Operational Authority
+  sub_domains:
+  - Procurement preparation
+  - Asset management
+  - Administrative coordination
+  - Operational implementation
+  delegator: Level 1 — Institutional Leadership
+  authority_holder: D08 (Execution/Coordination) / D03 & Level 1 (Procurement Approval)
+  delegated_authority: Administrative coordination, asset inventory tracking, and
+    procurement specification preparation.
+  scope_of_delegation: Level 4 routine operations; zero independent authority to award
+    contracts or approve payments.
+  preconditions: Approved work plan or project charter; vendor/cost comparison for
+    any procurement.
+  approval_requirements: D03 financial verification and Level 1 approval for any procurement
+    or asset disposal.
+  prohibited_actions: Splitting orders to bypass thresholds, self-accepting own requisitions
+    without control, or unapproved asset disposal.
+  reporting_obligations: Monthly Asset Register and Operational Log to D03 and D10.
+  delegation_duration: Annual operational cycle.
+  revocation_conditions: Procurement irregularity, undocumented asset movement, or
+    unauthorised vendor commitment.
+  escalation_conditions: Procurement irregularity, vendor conflict of interest, or
+    operational disruption.
+  required_evidence: Procurement Request, Vendor Quote Comparison, Asset Register,
+    Delivery Receipt.
+- code: H
+  name: Oversight Authority
+  sub_domains:
+  - Risk assessment
+  - Internal control
+  - Performance monitoring
+  - Audit
+  - Corrective action recommendations
+  delegator: Level 1 — Institutional Leadership
+  authority_holder: D10 (Independent Oversight)
+  delegated_authority: Unrestricted read-only access to governance, financial, technical,
+    and data logs for control testing and audit.
+  scope_of_delegation: Level 5 independent monitoring, audit, and escalation; zero
+    operational or approval authority.
+  preconditions: Independence from the process under review (or documented compensating
+    control in solo-founder mode).
+  approval_requirements: Audit Charter and formal remediation mandates approved by
+    Level 1 Leadership.
+  prohibited_actions: Approving operational expenditure, modifying audit logs, or
+    suppressing audit findings.
+  reporting_obligations: Direct reporting of audit findings, risk escalations, and
+    control failures to Level 1 Leadership.
+  delegation_duration: Standing independent mandate.
+  revocation_conditions: Compromised independence or Leadership-approved charter restructuring.
+  escalation_conditions: Control failure, policy breach, conflict of interest, or
+    unaddressed high residual risk.
+  required_evidence: Audit Report, Control Test Log, Risk Register, Corrective Action
+    Tracker.
+reserved_matters:
+  status: APPROVED — SUBJECT TO LEVEL 1 LEADERSHIP APPROVAL (CECEP MUSTAFA)
+  items:
+  - id: RM-01
+    matter: Adoption or amendment of institutional strategy and Strategic Operating
+      Model
+    authority: Level 1 — Institutional Leadership
+  - id: RM-02
+    matter: Creation, merger, or dissolution of formal organisational divisions
+    authority: Level 1 — Institutional Leadership
+  - id: RM-03
+    matter: Approval and formal adoption of institutional governance frameworks (DoA,
+      RACI, Financial SOP)
+    authority: Level 1 — Institutional Leadership
+  - id: RM-04
+    matter: Unbudgeted institutional commitments and THRESHOLD-04 / THRESHOLD-05 expenditure
+    authority: Level 1 — Institutional Leadership
+  - id: RM-05
+    matter: Material changes to approved programme scope, timeline, or budget
+    authority: Level 1 — Institutional Leadership
+  - id: RM-06
+    matter: Significant contractual commitments, MoUs, and binding external partnerships
+    authority: Level 1 — Institutional Leadership
+  - id: RM-07
+    matter: External disclosure or publication of restricted institutional or judicial
+      information (P2 exceptions, P3-P5)
+    authority: Level 1 — Institutional Leadership
+  - id: RM-08
+    matter: Deployment of high-impact AI systems or public-facing automated decision-support
+      tools
+    authority: Level 1 — Institutional Leadership
+  - id: RM-09
+    matter: Acceptance of material legal, regulatory, financial, or reputational risks
+    authority: Level 1 — Institutional Leadership
+  - id: RM-10
+    matter: Appointment, delegation, or removal of formal authority holders and monetary
+      threshold determination
+    authority: Level 1 — Institutional Leadership
+approved_by: Cecep Mustafa (Level 1 Institutional Leadership)
+approval_date: '2026-12-11'

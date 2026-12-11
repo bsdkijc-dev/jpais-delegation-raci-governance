@@ -1,0 +1,295 @@
+{
+  "status": "PASS WITH OBSERVATIONS",
+  "high_severity_conflicts": 0,
+  "small_org_observations": 36,
+  "findings": [
+    {
+      "process_id": "A01",
+      "conflict_type": "SMALL_ORG_MULTI_HATTING",
+      "divisions": "D01 -> Level 1",
+      "description": "In solo-founder mode, operational executor and Level 1 approver may be the same individual.",
+      "compensating_control": "Solo-founder multi-hatting: D01/Level 1 same person -> log consultation & versioned rationale",
+      "severity": "OBSERVATION"
+    },
+    {
+      "process_id": "A02",
+      "conflict_type": "SMALL_ORG_MULTI_HATTING",
+      "divisions": "D01 -> Level 1",
+      "description": "In solo-founder mode, operational executor and Level 1 approver may be the same individual.",
+      "compensating_control": "Compensating control: D03 capacity check logged",
+      "severity": "OBSERVATION"
+    },
+    {
+      "process_id": "A03",
+      "conflict_type": "SMALL_ORG_MULTI_HATTING",
+      "divisions": "D01 -> Level 1",
+      "description": "In solo-founder mode, operational executor and Level 1 approver may be the same individual.",
+      "compensating_control": "Compensating control: D10 independent review",
+      "severity": "OBSERVATION"
+    },
+    {
+      "process_id": "A04",
+      "conflict_type": "SMALL_ORG_MULTI_HATTING",
+      "divisions": "D01 -> Level 1",
+      "description": "In solo-founder mode, operational executor and Level 1 approver may be the same individual.",
+      "compensating_control": "Automated validate_raci.py check required",
+      "severity": "OBSERVATION"
+    },
+    {
+      "process_id": "A05",
+      "conflict_type": "SMALL_ORG_MULTI_HATTING",
+      "divisions": "D01 -> Level 1",
+      "description": "In solo-founder mode, operational executor and Level 1 approver may be the same individual.",
+      "compensating_control": "D10 verifies KPI data integrity",
+      "severity": "OBSERVATION"
+    },
+    {
+      "process_id": "B01",
+      "conflict_type": "SMALL_ORG_MULTI_HATTING",
+      "divisions": "D02 -> Level 1",
+      "description": "In solo-founder mode, operational executor and Level 1 approver may be the same individual.",
+      "compensating_control": "D01 alignment score recorded",
+      "severity": "OBSERVATION"
+    },
+    {
+      "process_id": "B02",
+      "conflict_type": "SMALL_ORG_MULTI_HATTING",
+      "divisions": "D02 -> Level 1",
+      "description": "In solo-founder mode, operational executor and Level 1 approver may be the same individual.",
+      "compensating_control": "Dual check D01+D03",
+      "severity": "OBSERVATION"
+    },
+    {
+      "process_id": "B03",
+      "conflict_type": "SMALL_ORG_MULTI_HATTING",
+      "divisions": "D02 -> Level 1",
+      "description": "In solo-founder mode, operational executor and Level 1 approver may be the same individual.",
+      "compensating_control": "No execution without signed charter",
+      "severity": "OBSERVATION"
+    },
+    {
+      "process_id": "B07",
+      "conflict_type": "SMALL_ORG_MULTI_HATTING",
+      "divisions": "D02 -> Level 1",
+      "description": "In solo-founder mode, operational executor and Level 1 approver may be the same individual.",
+      "compensating_control": "Material scope change is Reserved Matter RM-05",
+      "severity": "OBSERVATION"
+    },
+    {
+      "process_id": "B08",
+      "conflict_type": "SMALL_ORG_MULTI_HATTING",
+      "divisions": "D02 -> Level 1",
+      "description": "In solo-founder mode, operational executor and Level 1 approver may be the same individual.",
+      "compensating_control": "D10 verifies closure evidence",
+      "severity": "OBSERVATION"
+    },
+    {
+      "process_id": "B09",
+      "conflict_type": "SMALL_ORG_MULTI_HATTING",
+      "divisions": "D02, D03 -> Level 1",
+      "description": "In solo-founder mode, operational executor and Level 1 approver may be the same individual.",
+      "compensating_control": "Reserved decision; requires Level 1",
+      "severity": "OBSERVATION"
+    },
+    {
+      "process_id": "C01",
+      "conflict_type": "SMALL_ORG_MULTI_HATTING",
+      "divisions": "D03 -> Level 1",
+      "description": "In solo-founder mode, operational executor and Level 1 approver may be the same individual.",
+      "compensating_control": "D03 prepares; Level 1 approves",
+      "severity": "OBSERVATION"
+    },
+    {
+      "process_id": "C05",
+      "conflict_type": "SMALL_ORG_MULTI_HATTING",
+      "divisions": "D03 -> Level 1",
+      "description": "In solo-founder mode, operational executor and Level 1 approver may be the same individual.",
+      "compensating_control": "CTL-01 self-approval compensating control if solo",
+      "severity": "OBSERVATION"
+    },
+    {
+      "process_id": "C06",
+      "conflict_type": "SMALL_ORG_MULTI_HATTING",
+      "divisions": "D03 -> Level 1",
+      "description": "In solo-founder mode, operational executor and Level 1 approver may be the same individual.",
+      "compensating_control": "CTL-02 blocks unapproved paid services",
+      "severity": "OBSERVATION"
+    },
+    {
+      "process_id": "C07",
+      "conflict_type": "SMALL_ORG_MULTI_HATTING",
+      "divisions": "D03 -> Level 1",
+      "description": "In solo-founder mode, operational executor and Level 1 approver may be the same individual.",
+      "compensating_control": "THRESHOLD-04 applies to unbudgeted items",
+      "severity": "OBSERVATION"
+    },
+    {
+      "process_id": "C10",
+      "conflict_type": "SMALL_ORG_MULTI_HATTING",
+      "divisions": "D03 -> Level 1",
+      "description": "In solo-founder mode, operational executor and Level 1 approver may be the same individual.",
+      "compensating_control": "CTL-10 immutable financial audit trail",
+      "severity": "OBSERVATION"
+    },
+    {
+      "process_id": "D02",
+      "conflict_type": "SMALL_ORG_MULTI_HATTING",
+      "divisions": "D04 -> Level 1",
+      "description": "In solo-founder mode, operational executor and Level 1 approver may be the same individual.",
+      "compensating_control": "D04 reviews; Level 1 signs",
+      "severity": "OBSERVATION"
+    },
+    {
+      "process_id": "D05",
+      "conflict_type": "SMALL_ORG_MULTI_HATTING",
+      "divisions": "D04 -> Level 1",
+      "description": "In solo-founder mode, operational executor and Level 1 approver may be the same individual.",
+      "compensating_control": "CTL-08 gate for AI deployments",
+      "severity": "OBSERVATION"
+    },
+    {
+      "process_id": "D06",
+      "conflict_type": "SMALL_ORG_MULTI_HATTING",
+      "divisions": "D04 -> Level 1",
+      "description": "In solo-founder mode, operational executor and Level 1 approver may be the same individual.",
+      "compensating_control": "Prevents unauthorised MA RI/IJC representation",
+      "severity": "OBSERVATION"
+    },
+    {
+      "process_id": "D07",
+      "conflict_type": "SMALL_ORG_MULTI_HATTING",
+      "divisions": "D04 -> Level 1",
+      "description": "In solo-founder mode, operational executor and Level 1 approver may be the same individual.",
+      "compensating_control": "D10 independently audits disclosures",
+      "severity": "OBSERVATION"
+    },
+    {
+      "process_id": "D08",
+      "conflict_type": "SMALL_ORG_MULTI_HATTING",
+      "divisions": "D04 -> Level 1",
+      "description": "In solo-founder mode, operational executor and Level 1 approver may be the same individual.",
+      "compensating_control": "Statutory deadlines verified by D04",
+      "severity": "OBSERVATION"
+    },
+    {
+      "process_id": "E01",
+      "conflict_type": "SMALL_ORG_MULTI_HATTING",
+      "divisions": "D05 -> Level 1",
+      "description": "In solo-founder mode, operational executor and Level 1 approver may be the same individual.",
+      "compensating_control": "Localhost-only & zero-cost-first",
+      "severity": "OBSERVATION"
+    },
+    {
+      "process_id": "E06",
+      "conflict_type": "SMALL_ORG_MULTI_HATTING",
+      "divisions": "D05 -> Level 1",
+      "description": "In solo-founder mode, operational executor and Level 1 approver may be the same individual.",
+      "compensating_control": "Reserved Matter RM-08",
+      "severity": "OBSERVATION"
+    },
+    {
+      "process_id": "E10",
+      "conflict_type": "SMALL_ORG_MULTI_HATTING",
+      "divisions": "D05 -> Level 1",
+      "description": "In solo-founder mode, operational executor and Level 1 approver may be the same individual.",
+      "compensating_control": "Immediate endpoint disable on critical risk",
+      "severity": "OBSERVATION"
+    },
+    {
+      "process_id": "F03",
+      "conflict_type": "SMALL_ORG_MULTI_HATTING",
+      "divisions": "D05, D06 -> Level 1",
+      "description": "In solo-founder mode, operational executor and Level 1 approver may be the same individual.",
+      "compensating_control": "P3-P5 access strictly restricted",
+      "severity": "OBSERVATION"
+    },
+    {
+      "process_id": "F08",
+      "conflict_type": "SMALL_ORG_MULTI_HATTING",
+      "divisions": "D06 -> Level 1",
+      "description": "In solo-founder mode, operational executor and Level 1 approver may be the same individual.",
+      "compensating_control": "Reserved Matter RM-07",
+      "severity": "OBSERVATION"
+    },
+    {
+      "process_id": "F10",
+      "conflict_type": "SMALL_ORG_MULTI_HATTING",
+      "divisions": "D05, D06 -> Level 1",
+      "description": "In solo-founder mode, operational executor and Level 1 approver may be the same individual.",
+      "compensating_control": "Verify backup & legal hold first",
+      "severity": "OBSERVATION"
+    },
+    {
+      "process_id": "G09",
+      "conflict_type": "SMALL_ORG_MULTI_HATTING",
+      "divisions": "D07, D09 -> Level 1",
+      "description": "In solo-founder mode, operational executor and Level 1 approver may be the same individual.",
+      "compensating_control": "Must include non-official disclaimer",
+      "severity": "OBSERVATION"
+    },
+    {
+      "process_id": "H03",
+      "conflict_type": "SMALL_ORG_MULTI_HATTING",
+      "divisions": "D08 -> Level 1",
+      "description": "In solo-founder mode, operational executor and Level 1 approver may be the same individual.",
+      "compensating_control": "No PO without Expenditure Auth",
+      "severity": "OBSERVATION"
+    },
+    {
+      "process_id": "H06",
+      "conflict_type": "SMALL_ORG_MULTI_HATTING",
+      "divisions": "D08 -> Level 1",
+      "description": "In solo-founder mode, operational executor and Level 1 approver may be the same individual.",
+      "compensating_control": "Requires D06 data wipe before disposal",
+      "severity": "OBSERVATION"
+    },
+    {
+      "process_id": "I03",
+      "conflict_type": "SMALL_ORG_MULTI_HATTING",
+      "divisions": "D09 -> Level 1",
+      "description": "In solo-founder mode, operational executor and Level 1 approver may be the same individual.",
+      "compensating_control": "Reserved Matter RM-06",
+      "severity": "OBSERVATION"
+    },
+    {
+      "process_id": "I04",
+      "conflict_type": "SMALL_ORG_MULTI_HATTING",
+      "divisions": "D09 -> Level 1",
+      "description": "In solo-founder mode, operational executor and Level 1 approver may be the same individual.",
+      "compensating_control": "CTL-04 duplicate-funding check",
+      "severity": "OBSERVATION"
+    },
+    {
+      "process_id": "I06",
+      "conflict_type": "SMALL_ORG_MULTI_HATTING",
+      "divisions": "D09 -> Level 1",
+      "description": "In solo-founder mode, operational executor and Level 1 approver may be the same individual.",
+      "compensating_control": "Minimalist academic style; no P3-P5",
+      "severity": "OBSERVATION"
+    },
+    {
+      "process_id": "I08",
+      "conflict_type": "SMALL_ORG_MULTI_HATTING",
+      "divisions": "D09 -> Level 1",
+      "description": "In solo-founder mode, operational executor and Level 1 approver may be the same individual.",
+      "compensating_control": "Zero-cost-first baseline preserved",
+      "severity": "OBSERVATION"
+    },
+    {
+      "process_id": "J02",
+      "conflict_type": "SMALL_ORG_MULTI_HATTING",
+      "divisions": "D10 -> Level 1",
+      "description": "In solo-founder mode, operational executor and Level 1 approver may be the same individual.",
+      "compensating_control": "CTL-01..CTL-11 baseline",
+      "severity": "OBSERVATION"
+    },
+    {
+      "process_id": "J10",
+      "conflict_type": "SMALL_ORG_MULTI_HATTING",
+      "divisions": "D10 -> Level 1",
+      "description": "In solo-founder mode, operational executor and Level 1 approver may be the same individual.",
+      "compensating_control": "Level 1 acknowledges & directs action",
+      "severity": "OBSERVATION"
+    }
+  ]
+}

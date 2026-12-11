@@ -1,0 +1,1691 @@
+version: '1.0'
+status: APPROVED
+catalogue_note: JPAIS Integrated Business Process Catalogue v1.0 was not found in
+  Drive/workspace; all 88 processes across domains A-J are provisional and aligned
+  to D01-D10 and JPAIS Strategic Operating Model.
+small_org_compensating_control: In solo-founder / small-team mode where one person
+  holds multiple D01-D10 hats, self-approval is mitigated via mandatory dual-stage
+  separation (Draft -> Independent Verification Checklist -> Timestamped Human Sign-Off)
+  and immutable audit logging.
+domains:
+- code: A
+  name: Strategic Management
+  range: A01-A05
+- code: B
+  name: Programme & Project Management
+  range: B01-B09
+- code: C
+  name: Financial & Resource Management
+  range: C01-C10
+- code: D
+  name: Legal & Compliance
+  range: D01-D08
+- code: E
+  name: Technology & AI Engineering
+  range: E01-E10
+- code: F
+  name: Data Governance
+  range: F01-F10
+- code: G
+  name: Research & Policy Development
+  range: G01-G10
+- code: H
+  name: Operations & Administration
+  range: H01-H08
+- code: I
+  name: Partnerships & Development
+  range: I01-I08
+- code: J
+  name: Monitoring, Evaluation & Audit
+  range: J01-J10
+processes:
+- id: A01
+  domain: A
+  name: Institutional Vision & Strategic Plan Formulation
+  owner: D01
+  R:
+  - D01
+  A: Level 1
+  C:
+  - D02
+  - D03
+  - D04
+  - D07
+  - D10
+  I:
+  - D05
+  - D06
+  - D08
+  - D09
+  gate: Level 1 Leadership Approval
+  evidence: Approved Strategic Plan
+  escalation: D01 -> Level 1
+  operational: true
+  conflict_note: 'Solo-founder multi-hatting: D01/Level 1 same person -> log consultation
+    & versioned rationale'
+- id: A02
+  domain: A
+  name: Annual Work Programme & Priority Setting
+  owner: D01
+  R:
+  - D01
+  A: Level 1
+  C:
+  - D02
+  - D03
+  - D05
+  - D07
+  I:
+  - D04
+  - D06
+  - D08
+  - D09
+  - D10
+  gate: Level 1 Leadership Approval
+  evidence: Annual Work Plan & Priority Matrix
+  escalation: D01 -> Level 1
+  operational: true
+  conflict_note: 'Compensating control: D03 capacity check logged'
+- id: A03
+  domain: A
+  name: Organisation Charter & Division Mandate Maintenance
+  owner: D01
+  R:
+  - D01
+  A: Level 1
+  C:
+  - D02
+  - D04
+  - D10
+  I:
+  - D03
+  - D05
+  - D06
+  - D07
+  - D08
+  - D09
+  gate: Level 1 Leadership Approval
+  evidence: Signed Organisation Charter v1.0
+  escalation: D01 -> Level 1
+  operational: true
+  conflict_note: 'Compensating control: D10 independent review'
+- id: A04
+  domain: A
+  name: Delegation of Authority & RACI Governance Maintenance
+  owner: D01
+  R:
+  - D01
+  A: Level 1
+  C:
+  - D03
+  - D04
+  - D10
+  I:
+  - D02
+  - D05
+  - D06
+  - D07
+  - D08
+  - D09
+  gate: Level 1 + Validation PASS
+  evidence: DoA & RACI Validation Report
+  escalation: D10 -> Level 1
+  operational: true
+  conflict_note: Automated validate_raci.py check required
+- id: A05
+  domain: A
+  name: Strategic KPI Tracking & Institutional Performance Review
+  owner: D01
+  R:
+  - D01
+  A: Level 1
+  C:
+  - D02
+  - D10
+  I:
+  - D03
+  - D04
+  - D05
+  - D06
+  - D07
+  - D08
+  - D09
+  gate: Quarterly Leadership Review
+  evidence: Strategic Performance Report
+  escalation: D10 -> Level 1
+  operational: true
+  conflict_note: D10 verifies KPI data integrity
+- id: B01
+  domain: B
+  name: Programme Portfolio Planning & Prioritisation
+  owner: D02
+  R:
+  - D02
+  A: Level 1
+  C:
+  - D01
+  - D03
+  I:
+  - D04
+  - D05
+  - D06
+  - D07
+  - D08
+  - D09
+  - D10
+  gate: Level 1 Portfolio Approval
+  evidence: Programme Portfolio Register
+  escalation: D01 -> Level 1
+  operational: true
+  conflict_note: D01 alignment score recorded
+- id: B02
+  domain: B
+  name: Project Initiation & Concept Note Screening
+  owner: D02
+  R:
+  - D02
+  A: Level 1
+  C:
+  - D01
+  - D03
+  - D05
+  I:
+  - D04
+  - D06
+  - D10
+  gate: Initiation Gate (Level 1)
+  evidence: Screened Concept Note
+  escalation: D02 -> Level 1
+  operational: true
+  conflict_note: Dual check D01+D03
+- id: B03
+  domain: B
+  name: Project Charter & WBS Development
+  owner: D02
+  R:
+  - D02
+  A: Level 1
+  C:
+  - D03
+  - D04
+  - D05
+  - D06
+  I:
+  - D01
+  - D10
+  gate: Charter Sign-Off (Level 1)
+  evidence: Signed Project Charter & WBS
+  escalation: D02 -> Level 1
+  operational: true
+  conflict_note: No execution without signed charter
+- id: B04
+  domain: B
+  name: Cross-Divisional Dependency & Resource Coordination
+  owner: D02
+  R:
+  - D02
+  A: D02
+  C:
+  - D01
+  - D05
+  - D06
+  - D07
+  - D08
+  I:
+  - D03
+  - D10
+  gate: D02 Coordination Sign-Off
+  evidence: Dependency Matrix
+  escalation: ESC-02 -> Level 1
+  operational: true
+  conflict_note: Escalate unresolved conflicts to Level 1
+- id: B05
+  domain: B
+  name: Project Schedule & Milestone Monitoring
+  owner: D02
+  R:
+  - D02
+  A: D02
+  C:
+  - D05
+  - D07
+  - D08
+  I:
+  - D01
+  - D03
+  - D10
+  gate: Monthly Progress Review
+  evidence: Project Progress Report
+  escalation: ESC-09 -> Level 1
+  operational: true
+  conflict_note: Variance >15% triggers ESC-09
+- id: B06
+  domain: B
+  name: Deliverable Quality & Acceptance Verification
+  owner: D02
+  R:
+  - D02
+  A: D02
+  C:
+  - D06
+  - D07
+  - D10
+  I:
+  - D01
+  - D03
+  gate: Acceptance Gate
+  evidence: Deliverable Acceptance Checklist
+  escalation: ESC-09 -> Level 1
+  operational: true
+  conflict_note: CTL-06 prevents self-acceptance without checklist
+- id: B07
+  domain: B
+  name: Programme Scope & Change Request Management
+  owner: D02
+  R:
+  - D02
+  A: Level 1
+  C:
+  - D01
+  - D03
+  - D04
+  I:
+  - D05
+  - D06
+  - D10
+  gate: Level 1 Change Approval
+  evidence: Change Request Log & Decision
+  escalation: D02 -> Level 1
+  operational: true
+  conflict_note: Material scope change is Reserved Matter RM-05
+- id: B08
+  domain: B
+  name: Project Closure & Lessons Learned Documentation
+  owner: D02
+  R:
+  - D02
+  A: Level 1
+  C:
+  - D03
+  - D06
+  - D10
+  I:
+  - D01
+  - D04
+  gate: Closure Sign-Off (Level 1)
+  evidence: Project Closure & Lessons Report
+  escalation: D10 -> Level 1
+  operational: true
+  conflict_note: D10 verifies closure evidence
+- id: B09
+  domain: B
+  name: Programme Termination & Decommissioning
+  owner: D02
+  R:
+  - D02
+  - D03
+  A: Level 1
+  C:
+  - D01
+  - D04
+  - D06
+  - D10
+  I:
+  - D05
+  - D08
+  - D09
+  gate: Level 1 Termination Directive
+  evidence: Termination & Asset Disposition Record
+  escalation: D01/D10 -> Level 1
+  operational: true
+  conflict_note: Reserved decision; requires Level 1
+- id: C01
+  domain: C
+  name: Annual Institutional Budget Formulation
+  owner: D03
+  R:
+  - D03
+  A: Level 1
+  C:
+  - D01
+  - D02
+  - D08
+  I:
+  - D04
+  - D05
+  - D06
+  - D07
+  - D09
+  - D10
+  gate: Level 1 Budget Approval
+  evidence: Annual Budget Plan
+  escalation: ESC-01 -> Level 1
+  operational: true
+  conflict_note: D03 prepares; Level 1 approves
+- id: C02
+  domain: C
+  name: Programme & Activity Budget Request Preparation
+  owner: D03
+  R:
+  - D02
+  - D08
+  A: D02
+  C:
+  - D03
+  - D05
+  I:
+  - D01
+  - D10
+  gate: Completeness Check (D03)
+  evidence: Itemised Budget Request Form
+  escalation: D03 -> Level 1
+  operational: true
+  conflict_note: Preparer != Verifier != Approver
+- id: C03
+  domain: C
+  name: Cost Reasonableness, Zero-Cost & Duplicate-Funding Verification
+  owner: D03
+  R:
+  - D03
+  A: D03
+  C:
+  - D05
+  - D08
+  - D09
+  I:
+  - D02
+  - D10
+  gate: D03 Verification Sign-Off
+  evidence: Cost Verification & Duplicate Check Report
+  escalation: ESC-01 / D10
+  operational: true
+  conflict_note: CTL-04 duplicate funding control
+- id: C04
+  domain: C
+  name: Consolidated Budget Recommendation & Executive Brief
+  owner: D03
+  R:
+  - D03
+  A: D03
+  C:
+  - D01
+  - D04
+  - D10
+  I:
+  - D02
+  gate: D03 Recommendation Gate
+  evidence: Executive Financial Decision Brief
+  escalation: ESC-01 -> Level 1
+  operational: true
+  conflict_note: Recommendation is not approval
+- id: C05
+  domain: C
+  name: Budget Approval & Threshold Determination
+  owner: D03
+  R:
+  - D03
+  A: Level 1
+  C:
+  - D04
+  - D10
+  I:
+  - D01
+  - D02
+  - D08
+  gate: Level 1 Human Approval
+  evidence: Signed Budget Approval Record
+  escalation: Level 1
+  operational: true
+  conflict_note: CTL-01 self-approval compensating control if solo
+- id: C06
+  domain: C
+  name: Expenditure Authorisation & Commitment Control
+  owner: D03
+  R:
+  - D03
+  A: Level 1
+  C:
+  - D04
+  - D08
+  I:
+  - D02
+  - D10
+  gate: Expenditure Authorisation Certificate
+  evidence: Numbered Authorisation Certificate
+  escalation: ESC-08 -> Level 1
+  operational: true
+  conflict_note: CTL-02 blocks unapproved paid services
+- id: C07
+  domain: C
+  name: Budget Amendment & Reallocation Control
+  owner: D03
+  R:
+  - D03
+  A: Level 1
+  C:
+  - D01
+  - D02
+  - D10
+  I:
+  - D08
+  gate: Level 1 Amendment Approval
+  evidence: Budget Amendment & Variance Justification
+  escalation: ESC-01 -> Level 1
+  operational: true
+  conflict_note: THRESHOLD-04 applies to unbudgeted items
+- id: C08
+  domain: C
+  name: Budget Execution & Variance Monitoring
+  owner: D03
+  R:
+  - D03
+  A: D03
+  C:
+  - D02
+  - D08
+  I:
+  - D01
+  - D10
+  gate: Monthly Monitoring Review
+  evidence: Budget vs. Actuals Ledger
+  escalation: ESC-01 -> Level 1
+  operational: true
+  conflict_note: Original figures preserved separately
+- id: C09
+  domain: C
+  name: Payment Verification & Disbursement Control
+  owner: D03
+  R:
+  - D08
+  - D03
+  A: D03
+  C:
+  - D10
+  I:
+  - D02
+  gate: 3-Way Match Verification
+  evidence: Auth + Receipt + Invoice Match Log
+  escalation: ESC-06 / ESC-08
+  operational: true
+  conflict_note: Separate D08 receipt from D03 verification
+- id: C10
+  domain: C
+  name: Financial Accountability & Statutory Reporting
+  owner: D03
+  R:
+  - D03
+  A: Level 1
+  C:
+  - D04
+  - D10
+  I:
+  - D01
+  - D02
+  gate: Level 1 & D10 Sign-Off
+  evidence: Financial Accountability Report
+  escalation: D10 -> Level 1
+  operational: true
+  conflict_note: CTL-10 immutable financial audit trail
+- id: D01
+  domain: D
+  name: Statutory & Regulatory Obligation Monitoring
+  owner: D04
+  R:
+  - D04
+  A: D04
+  C:
+  - D06
+  - D07
+  I:
+  - D01
+  - D05
+  - D10
+  gate: Compliance Register Update
+  evidence: Legal Compliance Checklist
+  escalation: ESC-05 -> Level 1
+  operational: true
+  conflict_note: Mark unverified deadlines TBD
+- id: D02
+  domain: D
+  name: Contract, MoU & Agreement Legal Review
+  owner: D04
+  R:
+  - D04
+  A: Level 1
+  C:
+  - D03
+  - D08
+  - D09
+  I:
+  - D10
+  gate: D04 Clearance + Level 1 Sign-Off
+  evidence: Contract Review Memo
+  escalation: ESC-05 -> Level 1
+  operational: true
+  conflict_note: D04 reviews; Level 1 signs
+- id: D03
+  domain: D
+  name: Open-Source Licence & Intellectual Property Review
+  owner: D04
+  R:
+  - D04
+  A: D04
+  C:
+  - D05
+  - D06
+  - D07
+  I:
+  - D09
+  - D10
+  gate: IP & Licence Clearance
+  evidence: IP & Licensing Register
+  escalation: ESC-05 -> Level 1
+  operational: true
+  conflict_note: Required before external repo/dataset release
+- id: D04
+  domain: D
+  name: Data Protection & Privacy Impact Assessment (UU PDP)
+  owner: D04
+  R:
+  - D04
+  A: D04
+  C:
+  - D05
+  - D06
+  I:
+  - D07
+  - D10
+  gate: Privacy Clearance Gate
+  evidence: Data Protection Assessment
+  escalation: ESC-04 / ESC-11
+  operational: true
+  conflict_note: Mandatory for judicial/personal data
+- id: D05
+  domain: D
+  name: Ethical AI & Algorithmic Accountability Assessment
+  owner: D04
+  R:
+  - D04
+  A: Level 1
+  C:
+  - D05
+  - D06
+  - D07
+  - D10
+  I:
+  - D01
+  gate: Ethical AI Clearance + Level 1
+  evidence: Ethical AI Assessment Report
+  escalation: ESC-10 -> Level 1
+  operational: true
+  conflict_note: CTL-08 gate for AI deployments
+- id: D06
+  domain: D
+  name: Judicial & Institutional Representation Boundary Control
+  owner: D04
+  R:
+  - D04
+  A: Level 1
+  C:
+  - D07
+  - D09
+  I:
+  - D01
+  - D10
+  gate: Disclaimer & Mandate Check
+  evidence: Publication Disclaimer Log
+  escalation: ESC-05 -> Level 1
+  operational: true
+  conflict_note: Prevents unauthorised MA RI/IJC representation
+- id: D07
+  domain: D
+  name: Conflict of Interest & Ethics Disclosure Management
+  owner: D04
+  R:
+  - D04
+  A: Level 1
+  C:
+  - D10
+  I:
+  - D01
+  - D03
+  - D08
+  gate: Annual & Per-Transaction COI Check
+  evidence: COI Disclosure Register
+  escalation: ESC-07 -> Level 1
+  operational: true
+  conflict_note: D10 independently audits disclosures
+- id: D08
+  domain: D
+  name: Legal Risk Escalation & Regulatory Incident Response
+  owner: D04
+  R:
+  - D04
+  A: Level 1
+  C:
+  - D05
+  - D06
+  - D10
+  I:
+  - D01
+  gate: Level 1 Risk Decision
+  evidence: Regulatory Incident Closure Record
+  escalation: ESC-05 -> Level 1
+  operational: true
+  conflict_note: Statutory deadlines verified by D04
+- id: E01
+  domain: E
+  name: Local-First System Architecture & Stack Governance
+  owner: D05
+  R:
+  - D05
+  A: Level 1
+  C:
+  - D03
+  - D04
+  - D06
+  - D10
+  I:
+  - D02
+  gate: Architecture Approval
+  evidence: Architecture Decision Record
+  escalation: ESC-03 -> Level 1
+  operational: true
+  conflict_note: Localhost-only & zero-cost-first
+- id: E02
+  domain: E
+  name: Open-Source Tool & Dependency Evaluation
+  owner: D05
+  R:
+  - D05
+  A: D05
+  C:
+  - D03
+  - D04
+  I:
+  - D06
+  - D10
+  gate: D05 + D04 Licence Check
+  evidence: Tool Evaluation Log
+  escalation: ESC-03 / ESC-05
+  operational: true
+  conflict_note: Paid tools require Level 1 approval
+- id: E03
+  domain: E
+  name: Software, Pipeline & Micro-Agent Engineering
+  owner: D05
+  R:
+  - D05
+  A: D05
+  C:
+  - D02
+  - D06
+  - D07
+  I:
+  - D10
+  gate: Code Review & Unit Tests
+  evidence: Git Commit & Pytest Log
+  escalation: ESC-03 -> D02
+  operational: true
+  conflict_note: Version-controlled in Git
+- id: E04
+  domain: E
+  name: Database & Knowledge Graph Engineering (PostgreSQL/Qdrant/Neo4j)
+  owner: D05
+  R:
+  - D05
+  A: D05
+  C:
+  - D06
+  I:
+  - D07
+  - D10
+  gate: Schema & Connectivity Check
+  evidence: Schema Migration & Test Log
+  escalation: ESC-03 -> D06
+  operational: true
+  conflict_note: Bound strictly to 127.0.0.1
+- id: E05
+  domain: E
+  name: AI Model Evaluation, Benchmarking & Safety Testing
+  owner: D05
+  R:
+  - D05
+  A: D05
+  C:
+  - D04
+  - D07
+  - D10
+  I:
+  - D02
+  gate: Benchmark Pass Gate
+  evidence: Evaluation Benchmark Report
+  escalation: ESC-10 -> Level 1
+  operational: true
+  conflict_note: Deterministic symbolic gate check required
+- id: E06
+  domain: E
+  name: High-Impact AI Deployment Authorisation
+  owner: D05
+  R:
+  - D05
+  A: Level 1
+  C:
+  - D04
+  - D06
+  - D10
+  I:
+  - D01
+  - D02
+  - D07
+  gate: Level 1 Deployment Approval
+  evidence: Signed AI Deployment Authorisation
+  escalation: ESC-10 -> Level 1
+  operational: true
+  conflict_note: Reserved Matter RM-08
+- id: E07
+  domain: E
+  name: Infrastructure Security, SSH Tunnel & Access Hardening
+  owner: D05
+  R:
+  - D05
+  A: D05
+  C:
+  - D06
+  - D10
+  I:
+  - D04
+  gate: Security Hardening Check
+  evidence: UFW/SSH/Localhost Audit Log
+  escalation: ESC-04 -> Level 1
+  operational: true
+  conflict_note: CTL-07 infrastructure control
+- id: E08
+  domain: E
+  name: Automated Backup & Disaster Recovery Verification
+  owner: D05
+  R:
+  - D05
+  A: D05
+  C:
+  - D06
+  I:
+  - D10
+  gate: Daily Backup & Restore Test
+  evidence: Backup Log & Rsync Verification
+  escalation: ESC-04 -> Level 1
+  operational: true
+  conflict_note: GEEKOM -> Dell daily sync
+- id: E09
+  domain: E
+  name: Technical Release Management & Packaging
+  owner: D05
+  R:
+  - D05
+  A: D05
+  C:
+  - D02
+  - D04
+  - D06
+  I:
+  - D10
+  gate: Release Readiness Checklist
+  evidence: Release Tag & Checksum Manifest
+  escalation: ESC-03 -> Level 1
+  operational: true
+  conflict_note: External release needs Level 1
+- id: E10
+  domain: E
+  name: Technical Incident & AI Safety Response
+  owner: D05
+  R:
+  - D05
+  A: Level 1
+  C:
+  - D04
+  - D06
+  - D10
+  I:
+  - D02
+  gate: Incident Closure Sign-Off
+  evidence: AI/Tech Incident Report
+  escalation: ESC-10 / ESC-04
+  operational: true
+  conflict_note: Immediate endpoint disable on critical risk
+- id: F01
+  domain: F
+  name: Official Source Identification & Source Registry Management
+  owner: D06
+  R:
+  - D06
+  A: D06
+  C:
+  - D04
+  - D07
+  I:
+  - D05
+  - D10
+  gate: Source Authenticity Check
+  evidence: Source Registry CSV & URLs
+  escalation: ESC-05 -> D04
+  operational: true
+  conflict_note: Halt on HTTP 403 WAF challenges
+- id: F02
+  domain: F
+  name: Data Classification (P1-P5 & S0 Synthetic)
+  owner: D06
+  R:
+  - D06
+  A: D06
+  C:
+  - D04
+  - D07
+  I:
+  - D05
+  - D10
+  gate: Classification Gate
+  evidence: Data Classification Register
+  escalation: ESC-11 -> Level 1
+  operational: true
+  conflict_note: CTL-07 classification control
+- id: F03
+  domain: F
+  name: Data Access Control & Least-Privilege Provisioning
+  owner: D06
+  R:
+  - D06
+  - D05
+  A: Level 1
+  C:
+  - D04
+  - D10
+  I:
+  - D07
+  gate: Access Authorisation (P3-P4)
+  evidence: Access Control Register
+  escalation: ESC-04 -> Level 1
+  operational: true
+  conflict_note: P3-P5 access strictly restricted
+- id: F04
+  domain: F
+  name: 10-Field Provenance & SHA-256 Integrity Tracking
+  owner: D06
+  R:
+  - D06
+  A: D06
+  C:
+  - D05
+  I:
+  - D07
+  - D10
+  gate: Provenance Completeness Gate
+  evidence: Provenance & Hash Manifest
+  escalation: ESC-04 -> D05
+  operational: true
+  conflict_note: CTL-09 documentation control
+- id: F05
+  domain: F
+  name: Privacy Screening, Anonymisation & PII Exclusion
+  owner: D06
+  R:
+  - D06
+  A: D06
+  C:
+  - D04
+  - D07
+  I:
+  - D10
+  gate: Privacy Screening Pass
+  evidence: Privacy Assessment Log
+  escalation: ESC-11 -> Level 1
+  operational: true
+  conflict_note: Exclude judge/litigant/staff PII
+- id: F06
+  domain: F
+  name: Dataset Quality Assurance & Zero-Imputation Enforcement
+  owner: D06
+  R:
+  - D06
+  A: D06
+  C:
+  - D05
+  - D07
+  I:
+  - D10
+  gate: Quality Validation Pass
+  evidence: Data Quality & Completeness Report
+  escalation: ESC-09 -> D02
+  operational: true
+  conflict_note: Retain empty cells; zero imputation
+- id: F07
+  domain: F
+  name: Synthetic Dataset Generation & S0 Labelling
+  owner: D06
+  R:
+  - D05
+  - D06
+  A: D06
+  C:
+  - D04
+  - D07
+  I:
+  - D10
+  gate: S0 Synthetic Verification
+  evidence: Synthetic Manifest & Seed Log
+  escalation: ESC-11 -> D04
+  operational: true
+  conflict_note: Never label real records as S0
+- id: F08
+  domain: F
+  name: External Dataset Publication & Release Gate (GitHub/Kaggle)
+  owner: D06
+  R:
+  - D06
+  A: Level 1
+  C:
+  - D04
+  - D05
+  - D07
+  - D10
+  I:
+  - D09
+  gate: Publication Stop-Rule Gate
+  evidence: Signed Data Release Approval
+  escalation: ESC-11 -> Level 1
+  operational: true
+  conflict_note: Reserved Matter RM-07
+- id: F09
+  domain: F
+  name: Institutional Knowledge Base & Semantic Wiki Curation
+  owner: D06
+  R:
+  - D06
+  - D07
+  A: D06
+  C:
+  - D05
+  I:
+  - D01
+  - D10
+  gate: Editorial & Provenance Check
+  evidence: Wiki Change Log & Citations
+  escalation: D06 -> D07
+  operational: true
+  conflict_note: Separate verified facts from inferences
+- id: F10
+  domain: F
+  name: Data Retention, Archival & Secure Disposal
+  owner: D06
+  R:
+  - D06
+  - D05
+  A: Level 1
+  C:
+  - D04
+  - D10
+  I:
+  - D08
+  gate: Level 1 Disposal Approval
+  evidence: Retention & Sanitisation Certificate
+  escalation: ESC-04 -> Level 1
+  operational: true
+  conflict_note: Verify backup & legal hold first
+- id: G01
+  domain: G
+  name: Judicial Policy Research Agenda & Topic Scoping
+  owner: D07
+  R:
+  - D07
+  A: D07
+  C:
+  - D01
+  - D02
+  - D09
+  I:
+  - D04
+  - D06
+  - D10
+  gate: Research Alignment Check
+  evidence: Research Concept Note
+  escalation: D01 -> Level 1
+  operational: true
+  conflict_note: Aligns with Strategic Priorities
+- id: G02
+  domain: G
+  name: Statutory & Regulatory Harmonisation Analysis
+  owner: D07
+  R:
+  - D07
+  A: D07
+  C:
+  - D04
+  - D06
+  I:
+  - D01
+  - D10
+  gate: Source Verification Check
+  evidence: Regulatory Harmonisation Matrix
+  escalation: ESC-05 -> D04
+  operational: true
+  conflict_note: Official JDIH/BPK/MKRI sources only
+- id: G03
+  domain: G
+  name: Comparative Judicial Law & International Benchmarking
+  owner: D07
+  R:
+  - D07
+  A: D07
+  C:
+  - D06
+  I:
+  - D01
+  - D09
+  gate: Methodology Peer Check
+  evidence: Comparative Law Matrix
+  escalation: D07 -> D02
+  operational: true
+  conflict_note: Avoid uncritical legal transplantation
+- id: G04
+  domain: G
+  name: Empirical Judicial Data & Court Scorecard Analysis
+  owner: D07
+  R:
+  - D07
+  A: D07
+  C:
+  - D05
+  - D06
+  I:
+  - D01
+  - D10
+  gate: Statistical & Provenance Check
+  evidence: Empirical Analysis Notebook/CSV
+  escalation: ESC-09 -> D06
+  operational: true
+  conflict_note: Zero-imputation & PII-free
+- id: G05
+  domain: G
+  name: Legal Taxonomy & Knowledge Map Curation
+  owner: D07
+  R:
+  - D07
+  - D06
+  A: D06
+  C:
+  - D04
+  - D05
+  I:
+  - D10
+  gate: Taxonomy Consistency Check
+  evidence: Taxonomy YAML & Mapping Log
+  escalation: D06 -> D07
+  operational: true
+  conflict_note: Preserve original Indonesian legal terms
+- id: G06
+  domain: G
+  name: Policy Brief & Executive Briefing Drafting
+  owner: D07
+  R:
+  - D07
+  A: D07
+  C:
+  - D01
+  - D04
+  - D06
+  I:
+  - D09
+  - D10
+  gate: Editorial & Fact Check
+  evidence: Draft Policy Brief
+  escalation: ESC-05 -> D04
+  operational: true
+  conflict_note: Distinguish verified facts vs. AI inference
+- id: G07
+  domain: G
+  name: Academic Paper & Book Chapter Preparation
+  owner: D07
+  R:
+  - D07
+  A: D07
+  C:
+  - D04
+  - D06
+  I:
+  - D09
+  gate: Citation & Ethics Check
+  evidence: Manuscript & Reference List
+  escalation: D04 -> Level 1
+  operational: true
+  conflict_note: Disclose AI assistance transparently
+- id: G08
+  domain: G
+  name: Research Output Peer Review & Fact Verification
+  owner: D07
+  R:
+  - D07
+  A: D07
+  C:
+  - D04
+  - D06
+  - D10
+  I:
+  - D02
+  gate: Verification Sign-Off
+  evidence: Fact-Check & Citation Audit Log
+  escalation: ESC-09 -> Level 1
+  operational: true
+  conflict_note: CTL-06 verification gate
+- id: G09
+  domain: G
+  name: Research Dissemination & Institutional Briefing Approval
+  owner: D07
+  R:
+  - D07
+  - D09
+  A: Level 1
+  C:
+  - D04
+  - D06
+  - D10
+  I:
+  - D01
+  gate: Level 1 External Release Approval
+  evidence: Approved Briefing Deck & Release Log
+  escalation: ESC-11 -> Level 1
+  operational: true
+  conflict_note: Must include non-official disclaimer
+- id: G10
+  domain: G
+  name: Policy Impact & Research Evaluation
+  owner: D07
+  R:
+  - D07
+  - D10
+  A: D10
+  C:
+  - D01
+  - D02
+  I:
+  - D09
+  gate: Evaluation Report Sign-Off
+  evidence: Research Impact Evaluation Report
+  escalation: D10 -> Level 1
+  operational: true
+  conflict_note: D10 provides independent evaluation
+- id: H01
+  domain: H
+  name: Administrative Workflow & Calendar Coordination
+  owner: D08
+  R:
+  - D08
+  A: D08
+  C:
+  - D02
+  I:
+  - D01
+  - D03
+  gate: Routine Operational Log
+  evidence: Schedule & Coordination Log
+  escalation: D02 -> Level 1
+  operational: true
+  conflict_note: Routine Level 4 execution
+- id: H02
+  domain: H
+  name: Procurement Specification & Vendor Quote Collection
+  owner: D08
+  R:
+  - D08
+  A: D08
+  C:
+  - D03
+  - D05
+  I:
+  - D10
+  gate: D03 Cost Check
+  evidence: Procurement Spec & Quote Matrix
+  escalation: ESC-06 -> D10
+  operational: true
+  conflict_note: CTL-05 separate spec from award
+- id: H03
+  domain: H
+  name: Procurement Award & Purchase Order Execution
+  owner: D08
+  R:
+  - D08
+  A: Level 1
+  C:
+  - D03
+  - D04
+  I:
+  - D10
+  gate: Level 1 Award Approval
+  evidence: Signed PO / Contract
+  escalation: ESC-06 -> Level 1
+  operational: true
+  conflict_note: No PO without Expenditure Auth
+- id: H04
+  domain: H
+  name: Goods/Services Delivery Receipt & Acceptance
+  owner: D08
+  R:
+  - D08
+  A: D08
+  C:
+  - D02
+  - D05
+  I:
+  - D03
+  - D10
+  gate: Independent Receipt Check
+  evidence: Signed Delivery Receipt
+  escalation: ESC-06 -> D03
+  operational: true
+  conflict_note: CTL-05 separate from payment
+- id: H05
+  domain: H
+  name: Hardware & Digital Asset Inventory Management
+  owner: D08
+  R:
+  - D08
+  A: D08
+  C:
+  - D05
+  - D03
+  I:
+  - D10
+  gate: Quarterly Inventory Audit
+  evidence: Asset Inventory Register
+  escalation: D10 -> Level 1
+  operational: true
+  conflict_note: Tracks Dell, GEEKOM, licences
+- id: H06
+  domain: H
+  name: Asset Maintenance, Upgrade & Disposal Administration
+  owner: D08
+  R:
+  - D08
+  A: Level 1
+  C:
+  - D03
+  - D05
+  - D06
+  I:
+  - D10
+  gate: Level 1 Disposal Approval
+  evidence: Maintenance/Disposal Record
+  escalation: ESC-04 -> Level 1
+  operational: true
+  conflict_note: Requires D06 data wipe before disposal
+- id: H07
+  domain: H
+  name: Institutional Document Control & Archival Administration
+  owner: D08
+  R:
+  - D08
+  A: D08
+  C:
+  - D06
+  I:
+  - D10
+  gate: Archive Completeness Check
+  evidence: Document Control Index
+  escalation: D06 -> D10
+  operational: true
+  conflict_note: CTL-09 documentation control
+- id: H08
+  domain: H
+  name: Operational Continuity & Workspace Safety Administration
+  owner: D08
+  R:
+  - D08
+  A: D08
+  C:
+  - D05
+  - D10
+  I:
+  - D01
+  gate: Continuity Checklist
+  evidence: Operational Continuity Log
+  escalation: ESC-04 -> Level 1
+  operational: true
+  conflict_note: Covers power/network/backup readiness
+- id: I01
+  domain: I
+  name: Institutional Stakeholder Mapping & Partner Pipeline
+  owner: D09
+  R:
+  - D09
+  A: D09
+  C:
+  - D01
+  - D07
+  I:
+  - D10
+  gate: Pipeline Review
+  evidence: Stakeholder & Partner Register
+  escalation: D01 -> Level 1
+  operational: true
+  conflict_note: Exploratory only; non-binding
+- id: I02
+  domain: I
+  name: Partnership Concept Note & Collaboration Proposal Drafting
+  owner: D09
+  R:
+  - D09
+  A: D09
+  C:
+  - D01
+  - D04
+  - D07
+  I:
+  - D03
+  - D10
+  gate: D01/D04 Pre-Review
+  evidence: Partnership Concept Note
+  escalation: D04 -> Level 1
+  operational: true
+  conflict_note: Marked non-binding until MoU
+- id: I03
+  domain: I
+  name: MoU & Collaboration Agreement Negotiation & Approval
+  owner: D09
+  R:
+  - D09
+  A: Level 1
+  C:
+  - D01
+  - D03
+  - D04
+  - D06
+  I:
+  - D10
+  gate: Level 1 MoU Sign-Off
+  evidence: Signed MoU & Legal Review
+  escalation: ESC-05 -> Level 1
+  operational: true
+  conflict_note: Reserved Matter RM-06
+- id: I04
+  domain: I
+  name: Grant & Funding Opportunity Screening & Proposal
+  owner: D09
+  R:
+  - D09
+  A: Level 1
+  C:
+  - D01
+  - D03
+  - D04
+  I:
+  - D02
+  - D10
+  gate: Level 1 Submission Approval
+  evidence: Grant Proposal & Duplicate Check
+  escalation: ESC-01 / ESC-05
+  operational: true
+  conflict_note: CTL-04 duplicate-funding check
+- id: I05
+  domain: I
+  name: External Dissemination Event & Seminar Coordination
+  owner: D09
+  R:
+  - D09
+  A: D09
+  C:
+  - D07
+  - D04
+  - D08
+  I:
+  - D01
+  - D10
+  gate: Event Readiness Sign-Off
+  evidence: Event Brief & Speaker Clearances
+  escalation: ESC-11 -> Level 1
+  operational: true
+  conflict_note: BRIN/MA RI style event governance
+- id: I06
+  domain: I
+  name: Public Portfolio, Website & GitHub Branding Governance
+  owner: D09
+  R:
+  - D09
+  A: Level 1
+  C:
+  - D04
+  - D05
+  - D06
+  - D07
+  I:
+  - D10
+  gate: Publication Clearance
+  evidence: Approved Public Profile/Site Copy
+  escalation: ESC-11 -> Level 1
+  operational: true
+  conflict_note: Minimalist academic style; no P3-P5
+- id: I07
+  domain: I
+  name: Partner Performance & Relationship Review
+  owner: D09
+  R:
+  - D09
+  A: D09
+  C:
+  - D02
+  - D07
+  - D10
+  I:
+  - D01
+  gate: Annual Partner Review
+  evidence: Partner Review Summary
+  escalation: ESC-07 / ESC-09
+  operational: true
+  conflict_note: Check ongoing COI
+- id: I08
+  domain: I
+  name: Funding Sustainability & Business Development Planning
+  owner: D09
+  R:
+  - D09
+  A: Level 1
+  C:
+  - D01
+  - D03
+  I:
+  - D04
+  - D10
+  gate: Level 1 Strategic Review
+  evidence: Sustainability Plan
+  escalation: D01 -> Level 1
+  operational: true
+  conflict_note: Zero-cost-first baseline preserved
+- id: J01
+  domain: J
+  name: Enterprise Risk Identification & Risk Register Maintenance
+  owner: D10
+  R:
+  - D10
+  A: D10
+  C:
+  - D01
+  - D03
+  - D04
+  - D05
+  - D06
+  I:
+  - Level 1
+  - D02
+  gate: Quarterly Risk Review
+  evidence: Enterprise Risk Register
+  escalation: Direct to Level 1
+  operational: true
+  conflict_note: D10 independent of operations
+- id: J02
+  domain: J
+  name: Internal Control Design & Control Register Maintenance
+  owner: D10
+  R:
+  - D10
+  A: Level 1
+  C:
+  - D03
+  - D04
+  - D06
+  I:
+  - D01
+  - D02
+  - D05
+  - D08
+  gate: Level 1 Control Adoption
+  evidence: Accountability & Control Register
+  escalation: Direct to Level 1
+  operational: true
+  conflict_note: CTL-01..CTL-11 baseline
+- id: J03
+  domain: J
+  name: Automated RACI, Delegation & Role-Conflict Validation
+  owner: D10
+  R:
+  - D10
+  A: D10
+  C:
+  - D05
+  - D01
+  I:
+  - Level 1
+  - D03
+  - D04
+  gate: Automated Validation PASS
+  evidence: run_all_validations.py Report
+  escalation: Direct to Level 1
+  operational: true
+  conflict_note: CTL-11 enforcement
+- id: J04
+  domain: J
+  name: Financial Control & Expenditure Audit
+  owner: D10
+  R:
+  - D10
+  A: D10
+  C:
+  - D03
+  - D08
+  I:
+  - Level 1
+  gate: Audit Report Issuance
+  evidence: Financial Control Audit Report
+  escalation: ESC-08 -> Level 1
+  operational: true
+  conflict_note: Independent of D03 execution
+- id: J05
+  domain: J
+  name: Data Governance, Privacy & Publication Compliance Audit
+  owner: D10
+  R:
+  - D10
+  A: D10
+  C:
+  - D04
+  - D06
+  I:
+  - Level 1
+  - D05
+  gate: Compliance Audit Sign-Off
+  evidence: Data & Privacy Audit Log
+  escalation: ESC-11 -> Level 1
+  operational: true
+  conflict_note: Verifies P1-P5 & Publication Stop Rules
+- id: J06
+  domain: J
+  name: AI Reliability, Grounding & Safety Audit
+  owner: D10
+  R:
+  - D10
+  A: D10
+  C:
+  - D04
+  - D05
+  - D07
+  I:
+  - Level 1
+  gate: AI Audit Sign-Off
+  evidence: AI Safety Audit Report
+  escalation: ESC-10 -> Level 1
+  operational: true
+  conflict_note: Verifies deterministic gates
+- id: J07
+  domain: J
+  name: Programme & Institutional Performance Evaluation
+  owner: D10
+  R:
+  - D10
+  A: D10
+  C:
+  - D01
+  - D02
+  - D07
+  I:
+  - Level 1
+  gate: Annual Evaluation Report
+  evidence: Institutional M&E Report
+  escalation: ESC-09 -> Level 1
+  operational: true
+  conflict_note: Objective outcome assessment
+- id: J08
+  domain: J
+  name: Audit Trail & Decision Record Integrity Verification
+  owner: D10
+  R:
+  - D10
+  A: D10
+  C:
+  - D05
+  - D06
+  I:
+  - Level 1
+  gate: Trail Integrity Pass
+  evidence: Audit Trail Verification Log
+  escalation: ESC-04 -> Level 1
+  operational: true
+  conflict_note: CTL-10 enforcement
+- id: J09
+  domain: J
+  name: Corrective Action Tracking & Remediation Verification
+  owner: D10
+  R:
+  - D10
+  A: D10
+  C:
+  - D02
+  - D03
+  - D04
+  I:
+  - Level 1
+  gate: Remediation Closure
+  evidence: Corrective Action Tracker
+  escalation: Direct to Level 1
+  operational: true
+  conflict_note: No finding closed without evidence
+- id: J10
+  domain: J
+  name: Independent Governance Assurance Reporting to Leadership
+  owner: D10
+  R:
+  - D10
+  A: Level 1
+  C:
+  - D01
+  - D04
+  I:
+  - D02
+  - D03
+  - D05
+  - D06
+  - D07
+  - D08
+  - D09
+  gate: Leadership Assurance Review
+  evidence: Annual Governance Assurance Report
+  escalation: Direct to Level 1
+  operational: true
+  conflict_note: Level 1 acknowledges & directs action
+approved_by: Cecep Mustafa (Level 1 Institutional Leadership)
+approval_date: '2026-12-11'

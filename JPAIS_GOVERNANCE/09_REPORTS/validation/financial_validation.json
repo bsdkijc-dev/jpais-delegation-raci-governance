@@ -1,0 +1,11 @@
+{
+  "validator": "validate_financial_controls.py",
+  "status": "PASS",
+  "safeguards_checked": 8,
+  "stages_checked": 14,
+  "thresholds_checked": 5,
+  "failure_count": 0,
+  "observation_count": 0,
+  "failures": [],
+  "observations": []
+}

@@ -1,0 +1,193 @@
+version: '1.0'
+status: APPROVED
+decision_rights_matrix:
+- decision_id: DR-01
+  domain: Strategic
+  decision: Adopt or amend JPAIS Institutional Strategy & Operating Model
+  recommend: D01
+  review: D02, D03, D04, D10
+  approve: Level 1 Leadership
+  execute: D01 / All Divisions
+  monitor: D01, D02
+  audit: D10
+  escalate: Level 1 Leadership
+- decision_id: DR-02
+  domain: Strategic
+  decision: Approve Annual Work Plan & Institutional KPIs
+  recommend: D01
+  review: D02, D03, D10
+  approve: Level 1 Leadership
+  execute: D01, D02
+  monitor: D01
+  audit: D10
+  escalate: Level 1 Leadership
+- decision_id: DR-03
+  domain: Programme
+  decision: Initiate or terminate a JPAIS Programme / Project
+  recommend: D02
+  review: D01, D03, D04, D05
+  approve: Level 1 Leadership
+  execute: D02 + Lead Division
+  monitor: D02, D10
+  audit: D10
+  escalate: D01 -> Level 1
+- decision_id: DR-04
+  domain: Programme
+  decision: Approve routine sprint/task re-sequencing within approved scope & budget
+  recommend: D02 / Executing Lead
+  review: D02
+  approve: Level 2/3 (D02 Lead)
+  execute: Executing Division
+  monitor: D02
+  audit: D10
+  escalate: Level 1 if milestone impact
+- decision_id: DR-05
+  domain: Financial
+  decision: Approve Annual Budget & Programme Budget Allocations
+  recommend: D03
+  review: D01, D02, D04, D10
+  approve: Level 1 Leadership
+  execute: D03
+  monitor: D03
+  audit: D10
+  escalate: Level 1 Leadership
+- decision_id: DR-06
+  domain: Financial
+  decision: Authorise Expenditure (THRESHOLD-01 to THRESHOLD-05)
+  recommend: D03
+  review: D03, D04 (if contract), D10 (if >T2)
+  approve: Level 1 (or approved delegate)
+  execute: D08 / D03
+  monitor: D03
+  audit: D10
+  escalate: D10 -> Level 1
+- decision_id: DR-07
+  domain: Financial
+  decision: Approve Unbudgeted Expenditure or Paid Subscription (THRESHOLD-04)
+  recommend: D03 + Requestor
+  review: D03, D04, D10
+  approve: Level 1 Leadership (Reserved)
+  execute: D03 / D08
+  monitor: D03, D10
+  audit: D10
+  escalate: Immediate to Level 1
+- decision_id: DR-08
+  domain: Procurement
+  decision: Select vendor & award procurement contract
+  recommend: D08
+  review: D03 (cost), D04 (contract)
+  approve: Level 1 Leadership
+  execute: D08
+  monitor: D03, D08
+  audit: D10
+  escalate: D10 -> Level 1
+- decision_id: DR-09
+  domain: Technology & AI
+  decision: Select local open-source stack & internal development tooling
+  recommend: D05
+  review: D04 (licence), D06 (data)
+  approve: Level 2 (D05 Lead) within zero-cost
+  execute: D05
+  monitor: D05
+  audit: D10
+  escalate: Level 1 if cost/risk
+- decision_id: DR-10
+  domain: Technology & AI
+  decision: Deploy high-impact AI system or public-facing AI service
+  recommend: D05
+  review: D04 (ethics/legal), D06 (data), D10 (risk)
+  approve: Level 1 Leadership (Reserved)
+  execute: D05
+  monitor: D05, D10
+  audit: D10
+  escalate: Level 1 Leadership
+- decision_id: DR-11
+  domain: Data
+  decision: Classify internal dataset (P1-P5, S0)
+  recommend: D06
+  review: D04 (if P3-P5/PII), D07 (owner)
+  approve: Level 2 (D06 Lead) for P1/P2/S0
+  execute: D06
+  monitor: D06
+  audit: D10
+  escalate: D04 -> Level 1
+- decision_id: DR-12
+  domain: Data
+  decision: Approve external publication / release of dataset or report (GitHub/Kaggle)
+  recommend: D06 / D07
+  review: D04 (IP/privacy), D06 (gate), D10 (audit)
+  approve: Level 1 Leadership (Reserved)
+  execute: D06 / D05
+  monitor: D06, D10
+  audit: D10
+  escalate: Level 1 Leadership
+- decision_id: DR-13
+  domain: Legal
+  decision: Issue legal/compliance clearance or accept material legal risk
+  recommend: D04
+  review: D10 (risk)
+  approve: Level 1 Leadership (Risk Acceptance)
+  execute: D04
+  monitor: D04, D10
+  audit: D10
+  escalate: Level 1 Leadership
+- decision_id: DR-14
+  domain: Partnership
+  decision: Execute MoU, institutional partnership, or funding agreement
+  recommend: D09
+  review: D01, D03, D04, D06
+  approve: Level 1 Leadership (Reserved)
+  execute: D09 + Level 1
+  monitor: D09, D02
+  audit: D10
+  escalate: Level 1 Leadership
+- decision_id: DR-15
+  domain: Oversight
+  decision: Initiate internal audit, control test, or compliance hold
+  recommend: D10
+  review: D04 (if legal)
+  approve: Level 5 (D10 Independent) / Level 1 (Charter)
+  execute: D10
+  monitor: D10
+  audit: Level 1 / External Peer
+  escalate: Direct to Level 1
+decision_boundary_register:
+- boundary_category: Independent Functional Division Decisions
+  examples:
+  - Internal task scheduling and work allocation within approved Project Charter (D02)
+  - Local localhost-bound code refactoring and unit testing with zero cost (D05)
+  - Internal literature review, citation verification, and working paper drafting
+    (D07)
+  - Routine administrative filing and asset inventory updates (D08)
+  - Independent audit sampling and control-testing initiation (D10)
+- boundary_category: Decisions Requiring Cross-Division Consultation
+  examples:
+  - Data classification of mixed/judicial corpora (D06 + D04 + D07)
+  - Technical architecture changes affecting data pipelines (D05 + D06 + D02)
+  - Programme priority scoring and annual work-plan sequencing (D01 + D02 + D03)
+  - Research dissemination events and external briefing decks (D07 + D09 + D04)
+- boundary_category: Decisions Requiring Executive (Level 1) Approval
+  examples:
+  - Formal adoption of any institutional governance framework or SOP
+  - Programme initiation, material scope modification, or termination
+  - All monetary thresholds (THRESHOLD-01..05) and budget approvals
+  - Appointment or removal of formal authority holders
+- boundary_category: Decisions Requiring Legal or Compliance Review (D04)
+  examples:
+  - Any external dataset, report, or code publication (IP, licence, UU PDP)
+  - All vendor contracts, MoUs, NDAs, and partnership agreements
+  - Deployment of AI models touching judicial or personal data
+  - Collection of public court data subject to website terms or WAF controls
+- boundary_category: Decisions Requiring Financial Approval (D03 + Level 1)
+  examples:
+  - Any expenditure request, purchase, or paid subscription/API
+  - Budget amendments, reallocations, and unbudgeted requests
+  - Procurement awards and asset acquisitions/disposals
+- boundary_category: Non-Delegable Reserved Decisions
+  examples:
+  - Amendments to JPAIS Strategic Operating Model or Organisation Charter
+  - Creation or dissolution of formal organisational divisions
+  - Acceptance of material legal, financial, or reputational risks
+  - External disclosure of P3-P5 restricted/confidential information
+  - Deployment of high-impact AI systems without human-in-command gate
+approved_by: Cecep Mustafa (Level 1 Institutional Leadership)

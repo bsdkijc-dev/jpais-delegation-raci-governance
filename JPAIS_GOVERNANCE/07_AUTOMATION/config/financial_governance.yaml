@@ -1,0 +1,230 @@
+version: '1.0'
+status: APPROVED
+note: Workflow and safeguards APPROVED by Cecep Mustafa (2026-12-11). Numeric IDR
+  ceilings for THRESHOLD-01..03 and THRESHOLD-05 remain TO BE DETERMINED AND APPROVED
+  BY JPAIS LEADERSHIP (placeholder [amount] not fabricated).
+financial_safeguards:
+- role: Budget Request Preparation
+  function: Requesting Division (D01-D09) / D02 (Programme)
+  rule: Initiates proposal and cost estimate; cannot verify or approve own request.
+- role: Budget Review
+  function: D03 (Finance) + D01 (Strategic Alignment) + D05 (Technical Feasibility)
+  rule: Independent completeness, strategic, and technical verification.
+- role: Budget Recommendation
+  function: D03 (Finance) consolidated with D04 (Legal) & D10 (Risk)
+  rule: Formal recommendation package; does not constitute approval.
+- role: Budget Approval
+  function: Level 1 — Institutional Leadership (or approved delegate per Threshold)
+  rule: Human-in-Command sign-off required; AI scoring cannot approve.
+- role: Expenditure Authorisation
+  function: Level 1 — Institutional Leadership (within approved budget)
+  rule: Separate from budget preparation; confirms funds and threshold compliance.
+- role: Payment Processing
+  function: D08 (Operations & Administration) / D03 (Finance Execution)
+  rule: Executes payment only against signed Expenditure Authorisation and invoice.
+- role: Payment Verification
+  function: D03 (Finance) / D10 (Oversight sample check)
+  rule: Reconciles invoice, delivery receipt (D08), and authorisation before/after
+    release.
+- role: Financial Accountability
+  function: D03 (Reporting) + Requesting Division (Output Delivery) + D10 (Audit)
+  rule: Tracks budget vs. actuals, preserves original figures, logs variances.
+workflow_stages:
+- stage: 1
+  name: Programme/activity proposal
+  responsible: Requesting Division (D01-D09)
+  accountable: D02 (Programme & Project Management) or Initiating Lead
+  supporting_docs: Concept Note / Activity Proposal
+  verification: Completeness of scope, objectives, and expected outputs
+  decision_criteria: Clear problem statement and alignment with JPAIS mission
+  rejection_conditions: Missing objectives, duplicate activity, or out-of-mandate
+    scope
+  escalation: D01 if strategic mandate unclear
+  audit_evidence: Registered Proposal ID and timestamped submission
+- stage: 2
+  name: Budget request preparation
+  responsible: Requesting Division + D03 support
+  accountable: Requesting Division Functional Lead
+  supporting_docs: Itemised Budget Request Form, zero-cost-first alternatives check
+  verification: Arithmetic accuracy and itemised unit basis
+  decision_criteria: Zero-additional-cost-first evaluated; no hidden recurring fees
+  rejection_conditions: Lump-sum unitemised figures or unapproved paid subscriptions
+  escalation: D03 if cost structure cannot be verified
+  audit_evidence: Budget Request Form with unique Budget Request ID
+- stage: 3
+  name: Strategic relevance assessment
+  responsible: D01
+  accountable: D01 Functional Lead
+  supporting_docs: Strategic Alignment Matrix, Annual Work Plan reference
+  verification: Mapping to approved strategic priorities and KPIs
+  decision_criteria: Direct contribution to JPAIS Strategic Operating Model
+  rejection_conditions: No link to strategic priorities or conflicting programme
+  escalation: Level 1 Leadership if strategic priority is disputed
+  audit_evidence: Signed Strategic Relevance Assessment Memo
+- stage: 4
+  name: Programme justification review
+  responsible: D02
+  accountable: D02 Functional Lead
+  supporting_docs: Project Charter / WBS / Implementation Timeline
+  verification: Delivery capacity, milestone realism, and cross-divisional dependencies
+  decision_criteria: Proportionate resources to outputs; realistic schedule
+  rejection_conditions: Unresolved dependency conflict or unrealistic delivery plan
+  escalation: D01/Level 1 if resource contention across divisions
+  audit_evidence: Programme Justification Review Checklist
+- stage: 5
+  name: Technical feasibility review
+  responsible: D05 (+ D06 for data)
+  accountable: D05 Functional Lead
+  supporting_docs: Technical Architecture Note, Existing Infrastructure Check
+  verification: Compatibility with local-first stack (Dell/GEEKOM, open-source)
+  decision_criteria: Reuses existing tools; no unnecessary paid cloud/API dependency
+  rejection_conditions: Security/localhost violation or unfeasible technical stack
+  escalation: Level 1 Leadership if new infrastructure acquisition proposed
+  audit_evidence: Technical Feasibility Sign-Off
+- stage: 6
+  name: Cost verification
+  responsible: D03
+  accountable: D03 Functional Lead
+  supporting_docs: Market/quote benchmarks, Duplicate-Funding Check, Threshold Tag
+  verification: Price reasonableness, no duplicate funding, liquidity/obligation check
+  decision_criteria: Economy, efficiency, and verified cost basis
+  rejection_conditions: Inflated estimates, duplicate funding, or missing quotes
+  escalation: D10 if suspected irregularity or threshold breach
+  audit_evidence: Cost Verification & Reasonableness Report
+- stage: 7
+  name: Legal and compliance review
+  responsible: D04
+  accountable: D04 Functional Lead
+  supporting_docs: Contract/Licence Review, Data Protection & Ethical AI Checklists
+  verification: Regulatory compliance, IP/licensing, and privacy safeguards
+  decision_criteria: No unresolved statutory, privacy, or licensing violations
+  rejection_conditions: Illegal data transfer, incompatible licence, or high unmitigated
+    legal risk
+  escalation: Level 1 Leadership for any material legal risk
+  audit_evidence: Legal & Compliance Clearance Memo
+- stage: 8
+  name: Risk assessment
+  responsible: D10
+  accountable: D10 Independent Oversight Lead
+  supporting_docs: Financial, Operational, Security, and COI Risk Matrix
+  verification: Independent risk scoring and compensating control check (for small-team
+    multi-hatting)
+  decision_criteria: Residual risk within acceptable governance boundaries
+  rejection_conditions: Unmitigated critical risk or undisclosed conflict of interest
+  escalation: Direct escalation to Level 1 Leadership
+  audit_evidence: Independent Risk Assessment Record
+- stage: 9
+  name: Consolidated recommendation
+  responsible: D03 (with D01, D02, D04, D10 inputs)
+  accountable: D03 Functional Lead
+  supporting_docs: Executive Financial Decision Brief
+  verification: All prior stage sign-offs attached and reconciled
+  decision_criteria: Clear Recommend / Modify / Defer / Reject option with rationale
+  rejection_conditions: Incomplete stage gates or conflicting unaddressed findings
+  escalation: Level 1 Leadership with full exception log
+  audit_evidence: Consolidated Executive Decision Brief
+- stage: 10
+  name: Leadership approval
+  responsible: Level 1 Institutional Leadership
+  accountable: Level 1 Institutional Leadership
+  supporting_docs: Executive Decision Brief and Threshold Classification
+  verification: Human-in-Command review; self-approval compensating control if solo-founder
+  decision_criteria: Institutional value, affordability, and risk acceptance
+  rejection_conditions: Leadership rejection or deferral
+  escalation: N/A (Final Institutional Authority)
+  audit_evidence: Signed Human Approval Decision Record
+- stage: 11
+  name: Expenditure authorisation
+  responsible: D03 (Preparation) / Level 1 (Sign-off)
+  accountable: Level 1 Institutional Leadership
+  supporting_docs: Approved Budget ID, Expenditure Authorisation Form
+  verification: Matches approved budget line and threshold limit
+  decision_criteria: Within approved budget and active period
+  rejection_conditions: Exceeds approved budget or unbudgeted (triggers THRESHOLD-04)
+  escalation: D03 & Level 1 for budget amendment
+  audit_evidence: Numbered Expenditure Authorisation Certificate
+- stage: 12
+  name: Implementation
+  responsible: Executing Division (D05/D07/D08)
+  accountable: D02 (Programme) / Executing Functional Lead
+  supporting_docs: Approved Work Plan, Delivery Receipts, Vendor Invoices
+  verification: Deliverables match approved scope; independent receipt check
+  decision_criteria: On-scope, on-time, zero unapproved commitments
+  rejection_conditions: Scope deviation or unverified deliverable
+  escalation: D02 / D03 / D10 on variance or irregularity
+  audit_evidence: Deliverable Acceptance Record & Payment Package
+- stage: 13
+  name: Financial monitoring
+  responsible: D03
+  accountable: D03 Functional Lead
+  supporting_docs: Budget vs. Actual Ledger, Variance & Exception Register
+  verification: Original figures preserved separately from calculated variances
+  decision_criteria: Spend within authorised tolerance; variances explained
+  rejection_conditions: Unexplained variance or overrun
+  escalation: D10 & Level 1 on threshold breach or overrun
+  audit_evidence: Monthly Financial Monitoring Report
+- stage: 14
+  name: Accountability reporting
+  responsible: D03 + Executing Division + D10 (Audit)
+  accountable: Level 1 Institutional Leadership (Final Acceptance)
+  supporting_docs: Financial Accountability Report, Output/Outcome Verification
+  verification: Reconciliation of expenditure to verified deliverables
+  decision_criteria: 100% expenditure accounted for with supporting receipts
+  rejection_conditions: Missing receipts, unverified outputs, or unresolved audit
+    flags
+  escalation: D10 formal audit investigation -> Level 1
+  audit_evidence: Closed Financial Accountability & Audit Closure Record
+thresholds:
+- id: THRESHOLD-01
+  category: Routine operational expenditure
+  monetary_value: TO BE DETERMINED AND APPROVED BY JPAIS LEADERSHIP
+  proposed_level: Level 2 / Level 3 (subject to Leadership delegation)
+  required_review: D08 specification + D03 cost verification
+  approval_authority: Cecep Mustafa (Level 1 Institutional Leadership)
+  supporting_docs: Itemised Operational Request, zero-cost check, quote/receipt
+  escalation: Escalate to Level 1 if cumulative spend approaches period cap or involves
+    recurring fee
+  status: TO BE DETERMINED (NUMERIC IDR CEILING PENDING)
+- id: THRESHOLD-02
+  category: Programme-level expenditure
+  monetary_value: TO BE DETERMINED AND APPROVED BY JPAIS LEADERSHIP
+  proposed_level: Level 1 (or delegated Level 2 with D03 sign-off)
+  required_review: D01 strategic + D02 programme + D03 cost + D05/D06 technical
+  approval_authority: Cecep Mustafa (Level 1 Institutional Leadership)
+  supporting_docs: Project Charter, Budget Justification Report, Cost Verification
+  escalation: Escalate to Level 1 if > approved programme line or cross-divisional
+    conflict
+  status: TO BE DETERMINED (NUMERIC IDR CEILING PENDING)
+- id: THRESHOLD-03
+  category: Major programme expenditure
+  monetary_value: TO BE DETERMINED AND APPROVED BY JPAIS LEADERSHIP
+  proposed_level: Level 1 — Institutional Leadership (Non-delegable)
+  required_review: Full 14-stage review (D01, D02, D03, D04, D05/D06, D10)
+  approval_authority: Cecep Mustafa (Level 1 Institutional Leadership)
+  supporting_docs: Full Business Case, Executive Decision Brief, Risk & Legal Assessments
+  escalation: Mandatory Level 1 review and D10 independent oversight sign-off
+  status: TO BE DETERMINED (NUMERIC IDR CEILING PENDING)
+- id: THRESHOLD-04
+  category: Unbudgeted expenditure
+  monetary_value: ANY AMOUNT ABOVE ZERO (UNBUDGETED)
+  proposed_level: Level 1 — Institutional Leadership (Reserved Matter)
+  required_review: D03 funding-source & variance review + D04 compliance + D10 risk
+  approval_authority: 'TO BE DETERMINED AND APPROVED BY JPAIS LEADERSHIP (Reserved:
+    Level 1)'
+  supporting_docs: Unbudgeted Exception Request, Budget Amendment Justification, Risk
+    Memo
+  escalation: Mandatory immediate escalation to D03, D10, and Level 1 Leadership
+  status: APPROVED
+- id: THRESHOLD-05
+  category: Institutional strategic commitment
+  monetary_value: TO BE DETERMINED AND APPROVED BY JPAIS LEADERSHIP (MULTI-YEAR /
+    BINDING)
+  proposed_level: Level 1 — Institutional Leadership (Non-delegable Reserved Matter)
+  required_review: Full D01, D03, D04, D09, D10 institutional review
+  approval_authority: Cecep Mustafa (Level 1 Institutional Leadership)
+  supporting_docs: Strategic Impact Brief, Legal/MoU Review, Multi-Year Sustainability
+    Plan
+  escalation: Mandatory Level 1 Leadership deliberation and formal Decision Record
+  status: TO BE DETERMINED (NUMERIC IDR CEILING PENDING)
+approved_by: Cecep Mustafa (Level 1 Institutional Leadership)
+approval_date: '2026-12-11'

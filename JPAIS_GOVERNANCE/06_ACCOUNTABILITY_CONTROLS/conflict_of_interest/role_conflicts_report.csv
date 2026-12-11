@@ -1,0 +1,37 @@
+process_id,conflict_type,divisions,description,compensating_control,severity
+A01,SMALL_ORG_MULTI_HATTING,D01 -> Level 1,"In solo-founder mode, operational executor and Level 1 approver may be the same individual.",Solo-founder multi-hatting: D01/Level 1 same person -> log consultation & versioned rationale,OBSERVATION
+A02,SMALL_ORG_MULTI_HATTING,D01 -> Level 1,"In solo-founder mode, operational executor and Level 1 approver may be the same individual.",Compensating control: D03 capacity check logged,OBSERVATION
+A03,SMALL_ORG_MULTI_HATTING,D01 -> Level 1,"In solo-founder mode, operational executor and Level 1 approver may be the same individual.",Compensating control: D10 independent review,OBSERVATION
+A04,SMALL_ORG_MULTI_HATTING,D01 -> Level 1,"In solo-founder mode, operational executor and Level 1 approver may be the same individual.",Automated validate_raci.py check required,OBSERVATION
+A05,SMALL_ORG_MULTI_HATTING,D01 -> Level 1,"In solo-founder mode, operational executor and Level 1 approver may be the same individual.",D10 verifies KPI data integrity,OBSERVATION
+B01,SMALL_ORG_MULTI_HATTING,D02 -> Level 1,"In solo-founder mode, operational executor and Level 1 approver may be the same individual.",D01 alignment score recorded,OBSERVATION
+B02,SMALL_ORG_MULTI_HATTING,D02 -> Level 1,"In solo-founder mode, operational executor and Level 1 approver may be the same individual.",Dual check D01+D03,OBSERVATION
+B03,SMALL_ORG_MULTI_HATTING,D02 -> Level 1,"In solo-founder mode, operational executor and Level 1 approver may be the same individual.",No execution without signed charter,OBSERVATION
+B07,SMALL_ORG_MULTI_HATTING,D02 -> Level 1,"In solo-founder mode, operational executor and Level 1 approver may be the same individual.",Material scope change is Reserved Matter RM-05,OBSERVATION
+B08,SMALL_ORG_MULTI_HATTING,D02 -> Level 1,"In solo-founder mode, operational executor and Level 1 approver may be the same individual.",D10 verifies closure evidence,OBSERVATION
+B09,SMALL_ORG_MULTI_HATTING,"D02, D03 -> Level 1","In solo-founder mode, operational executor and Level 1 approver may be the same individual.",Reserved decision; requires Level 1,OBSERVATION
+C01,SMALL_ORG_MULTI_HATTING,D03 -> Level 1,"In solo-founder mode, operational executor and Level 1 approver may be the same individual.",D03 prepares; Level 1 approves,OBSERVATION
+C05,SMALL_ORG_MULTI_HATTING,D03 -> Level 1,"In solo-founder mode, operational executor and Level 1 approver may be the same individual.",CTL-01 self-approval compensating control if solo,OBSERVATION
+C06,SMALL_ORG_MULTI_HATTING,D03 -> Level 1,"In solo-founder mode, operational executor and Level 1 approver may be the same individual.",CTL-02 blocks unapproved paid services,OBSERVATION
+C07,SMALL_ORG_MULTI_HATTING,D03 -> Level 1,"In solo-founder mode, operational executor and Level 1 approver may be the same individual.",THRESHOLD-04 applies to unbudgeted items,OBSERVATION
+C10,SMALL_ORG_MULTI_HATTING,D03 -> Level 1,"In solo-founder mode, operational executor and Level 1 approver may be the same individual.",CTL-10 immutable financial audit trail,OBSERVATION
+D02,SMALL_ORG_MULTI_HATTING,D04 -> Level 1,"In solo-founder mode, operational executor and Level 1 approver may be the same individual.",D04 reviews; Level 1 signs,OBSERVATION
+D05,SMALL_ORG_MULTI_HATTING,D04 -> Level 1,"In solo-founder mode, operational executor and Level 1 approver may be the same individual.",CTL-08 gate for AI deployments,OBSERVATION
+D06,SMALL_ORG_MULTI_HATTING,D04 -> Level 1,"In solo-founder mode, operational executor and Level 1 approver may be the same individual.",Prevents unauthorised MA RI/IJC representation,OBSERVATION
+D07,SMALL_ORG_MULTI_HATTING,D04 -> Level 1,"In solo-founder mode, operational executor and Level 1 approver may be the same individual.",D10 independently audits disclosures,OBSERVATION
+D08,SMALL_ORG_MULTI_HATTING,D04 -> Level 1,"In solo-founder mode, operational executor and Level 1 approver may be the same individual.",Statutory deadlines verified by D04,OBSERVATION
+E01,SMALL_ORG_MULTI_HATTING,D05 -> Level 1,"In solo-founder mode, operational executor and Level 1 approver may be the same individual.",Localhost-only & zero-cost-first,OBSERVATION
+E06,SMALL_ORG_MULTI_HATTING,D05 -> Level 1,"In solo-founder mode, operational executor and Level 1 approver may be the same individual.",Reserved Matter RM-08,OBSERVATION
+E10,SMALL_ORG_MULTI_HATTING,D05 -> Level 1,"In solo-founder mode, operational executor and Level 1 approver may be the same individual.",Immediate endpoint disable on critical risk,OBSERVATION
+F03,SMALL_ORG_MULTI_HATTING,"D05, D06 -> Level 1","In solo-founder mode, operational executor and Level 1 approver may be the same individual.",P3-P5 access strictly restricted,OBSERVATION
+F08,SMALL_ORG_MULTI_HATTING,D06 -> Level 1,"In solo-founder mode, operational executor and Level 1 approver may be the same individual.",Reserved Matter RM-07,OBSERVATION
+F10,SMALL_ORG_MULTI_HATTING,"D05, D06 -> Level 1","In solo-founder mode, operational executor and Level 1 approver may be the same individual.",Verify backup & legal hold first,OBSERVATION
+G09,SMALL_ORG_MULTI_HATTING,"D07, D09 -> Level 1","In solo-founder mode, operational executor and Level 1 approver may be the same individual.",Must include non-official disclaimer,OBSERVATION
+H03,SMALL_ORG_MULTI_HATTING,D08 -> Level 1,"In solo-founder mode, operational executor and Level 1 approver may be the same individual.",No PO without Expenditure Auth,OBSERVATION
+H06,SMALL_ORG_MULTI_HATTING,D08 -> Level 1,"In solo-founder mode, operational executor and Level 1 approver may be the same individual.",Requires D06 data wipe before disposal,OBSERVATION
+I03,SMALL_ORG_MULTI_HATTING,D09 -> Level 1,"In solo-founder mode, operational executor and Level 1 approver may be the same individual.",Reserved Matter RM-06,OBSERVATION
+I04,SMALL_ORG_MULTI_HATTING,D09 -> Level 1,"In solo-founder mode, operational executor and Level 1 approver may be the same individual.",CTL-04 duplicate-funding check,OBSERVATION
+I06,SMALL_ORG_MULTI_HATTING,D09 -> Level 1,"In solo-founder mode, operational executor and Level 1 approver may be the same individual.",Minimalist academic style; no P3-P5,OBSERVATION
+I08,SMALL_ORG_MULTI_HATTING,D09 -> Level 1,"In solo-founder mode, operational executor and Level 1 approver may be the same individual.",Zero-cost-first baseline preserved,OBSERVATION
+J02,SMALL_ORG_MULTI_HATTING,D10 -> Level 1,"In solo-founder mode, operational executor and Level 1 approver may be the same individual.",CTL-01..CTL-11 baseline,OBSERVATION
+J10,SMALL_ORG_MULTI_HATTING,D10 -> Level 1,"In solo-founder mode, operational executor and Level 1 approver may be the same individual.",Level 1 acknowledges & directs action,OBSERVATION

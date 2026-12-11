@@ -1,0 +1,18 @@
+{
+  "overall_status": "PASS WITH OBSERVATIONS",
+  "sqlite_database": "/working_dir/c_2979b20b9a67c08a/artifacts/file_generation/ttl=63d/intermediate/JPAIS_GOVERNANCE/07_AUTOMATION/jpais_governance.db",
+  "validators": {
+    "raci": "PASS",
+    "delegation": "PASS",
+    "financial_controls": "PASS",
+    "role_conflicts": "PASS WITH OBSERVATIONS"
+  },
+  "metrics": {
+    "total_raci_processes": 88,
+    "doa_decisions": 31,
+    "financial_stages": 14,
+    "thresholds": 5,
+    "high_severity_conflicts": 0,
+    "small_org_observations": 36
+  }
+}
